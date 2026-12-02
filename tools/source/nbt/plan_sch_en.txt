@@ -1,0 +1,1018 @@
+      «Registered»                                        «Approved»
+ Ministry of Justice                              by the Resolution of the Board
+ of the Republic of Tajikistan                 of the National Bank of Tajikistan
+No.587 dd. September 1, 2010                         No.181 dd. June 30, 2010
+
+    «Registered»                                            «Approved»
+ Changes and supplements                               Changes and supplements
+in the Ministry of Justice                         by the Resolution of the Board
+of the Republic of Tajikistan                     of the National Bank of Tajikistan
+No.587 “а” dd.May, 31, 2011                             No. 53 dd . March, 2011
+
+      «Registered»                                           «Approved»
+ Changes and supplements                              Changes and supplements
+ in the Ministry of Justice                     by the Resolution of the Board of the
+Republic of Tajikistan                               National Bank of Tajikistan
+No. 587, February 14, 2012                           No. 36 dd. February 10, 2012
+
+
+
+
+        Accounting rules for credit institutions and micro-financing institutions
+
+                                CHART OF ACCOUNTS
+
+  No                                     Description
+10000      ASSETS
+10100      CASH AND OTHER CASH DOCUMENTS
+10101      Cash - national currency
+10103      In cash dispenses - national currency
+10105      Cash - foreign currency
+10107      In cash dispenses - foreign currency
+10109      Checks and other cash documents
+10111      Cash in transit - national currency
+10115      Cash in transit - foreign currency
+10117      Cash in other structural subdivisions - national currency
+10119      Cash in other structural subdivisions - foreign currency
+10121      Traveller's cheques
+10131      Gold in bars
+10300      RECEIVABLES FROM THE NATIONAL BANK OF TAJIKISTAN
+10301      Correspondent account in the NBT - national currency
+10305      Correspondent account in the NBT - foreign currency
+10309      Required reserves in the NBT – national currency
+10311      Required reserves in the NBT - foreign currency
+10315      Other accounts in national currency
+10317   Other accounts in foreign currency
+10500   CORRESPONDENT ACCOUNTS PAYABLE
+10501   Correspondent accounts of banks in Tajikistan - national currency
+10505   Correspondent accounts of banks in Tajikistan - foreign currency
+10507   Correspondent accounts of banks abroad - national currency
+10509   Correspondent accounts of banks abroad - foreign currency
+10510   FIXED PLACEMENTS
+10511   Fixed placements of banks in Tajikistan - national currency
+10513   Fixed placements of banks in Tajikistan - foreign currency
+10515   Fixed placements of banks abroad - national currency
+10517   Fixed placements of banks abroad - foreign currency
+10518   FIXED PLACEMENTS OF NON-BANK CREDIT INSTITUTIONS
+10519   Fixed placements of non-bank credit institutions in Tajikistan - national
+        currency
+10521   Fixed placements of non-bank credit institutions in Tajikistan - foreign
+        currency
+10530   INTERBANK LOANS RECEIVABLE
+10531   Interbank loans of banks in Tajikistan – national currency
+10533   Interbank loans of banks in Tajikistan – foreign currency
+10535   Interbank loans of banks abroad – national currency
+10537   Interbank loans of banks abroad – foreign currency
+10539   Interbank loans of non-bank credit institutions in Tajikistan – national
+        currency
+10541   Interbank loans of non-bank credit institutions in Tajikistan –foreign
+        currency
+10543   Interbank loans of non-bank credit institutions abroad – national
+        currency
+10545   Interbank loans of non-bank credit institutions abroad – foreign
+        currency
+10550   SUBORDINATED LOANS
+10551   Subordinated loans of banks in Tajikistan – national currency
+
+10553   Subordinated loans of banks in Tajikistan – foreign currency
+10555   Subordinated loans of banks abroad – national currency
+10557   Subordinated loans of banks abroad – foreign currency
+
+10559   Subordinated loans of non-bank credit institutions in Tajikistan –
+        national currency
+10561   Subordinated loans of non-bank credit institutions in Tajikistan –
+        foreign currency
+10570   LOANS RECEIVABLE ON REPO BASIS
+10571   Loans on REPO basis– national currency
+10573   Loans on REPO basis– foreign currency
+10590   RECEIVABLE FROM NON-CREDIT INSTITUTIONS
+10591   From non- bank credit institutions in Tajikistan – national currency
+10593   From non-bank credit institutions in Tajikistan – foreign currency
+10595   From non-bank credit institutions abroad – national currency
+10597   From non- bank credit institutions abroad – foreign currency
+10700   LEASING AND OVERDRAFT
+10701   Financial rent (leasing) – national currency
+10703   Financial rent (leasing) – foreign currency
+10705   Overdue financial rent (leasing) - national currency
+10707   Overdue financial rent (leasing) - foreign currency
+10709   Financial rent (leasing) in the course of legal proceedings - national
+        currency
+10711   Financial rent (leasing) in the course of legal proceedings - foreign
+        currency
+10713   Prolonged financial rent (leasing) - national currency
+10715   Prolonged financial rent (leasing) - foreign currency
+10717   Prolonged overdue financial rent (leasing) - national currency
+10719   Prolonged overdue financial rent (leasing) - foreign currency
+10721   Prolonged financial rent (leasing) in the course of legal proceedings -
+        national currency
+10723   Prolonged financial rent (leasing) in the course of legal proceedings -
+        foreign currency
+10737   Provision for loss (further - PL) on financial rent (leasing) – national
+        currency
+10739   PL on financial rent (leasing) – foreign currency
+10741   Overdraft of commercial enterprises – national currency
+10743   Overdraft of commercial enterprises – foreign currency
+10745   Overdraft of agricultural enterprises – national currency
+10747   Overdraft of agricultural enterprises – foreign currency
+10749   Overdraft of state enterprises – national currency
+10751   Overdraft of state enterprises – foreign currency
+10752   Overdraft of entrepreneurs – national currency
+10753   Overdraft of individuals – national currency
+10754   Overdraft of entrepreneurs – foreign currency
+10755   Overdraft of individuals - foreign currency
+10757   Overdraft miscellaneous – national currency
+10759   Overdraft miscellaneous – foreign currency
+10761   Overdue overdtfat of commercial enterprises – national currency
+10763   Overdue overdraft of commercial enterprises – foreign currency
+10765   Overdue overdraft of agricultural enterprises – national currency
+10767   Overdue overdraft of agricultural enterprises – foreign currency
+10769   Overdue overdraft of state enterprises – national currency
+10771   Overdue overdraft of state enterprises – foreign currency
+10772   Overdue overdraft of entrepreneurs – national currency
+10773   Overdue overdraft of individuals – national currency
+10774   Overdue overdraft of entrepreneurs – foreign currency
+10775   Overdue overdraft of individuals – foreign currency
+10777   Overdue overdraft miscellaneous – national currency
+10779   Overdue overdraft miscellaneous – foreign currency
+10781   PL on overdraft of commercial enterprises – national currency
+10783   PL on overdraft of commercial enterprises – foreign currency
+
+10785   PL on overdraft of agricultural enterprises – national currency
+10787   PL on overdraft of agricultural enterprises – foreign currency
+10789   PL on overdraft of state enterprises – national currency
+10791   PL on overdraft of state enterprises – foreign currency
+10792   PL on overdraft of entrepreneurs – national currency
+10793   PL on overdraft of individuals – national currency
+10794   PL on overdraft of entrepreneurs – foreign currency
+10795   PL on overdraft of individuals – foreign currency
+10797   PL on overdraft miscellaneous – national currency
+10799   PL on overdraft miscellaneous – foreign currency
+10900   LOANS
+10901   Loans of commercial enterprises - national currency
+10903   Loans of commercial enterprises - foreign currency
+10905   Loans of agricultural enterprises - national currency
+10907   Loans of agricultural enterprises - foreign currency
+10909   Loans of state enterprises - national currency
+10911   Loans of state enterprises - foreign currency
+10912   Loans of entrepreneurs - national currency
+10913   Loans of individuals - national currency
+10914   Loans of entrepreneurs – foreign currency
+10915   Loans of individuals - foreign currency
+10917   Overdue loans of state enterprises - national currency
+10919   Overdue loans of commercial enterprises - national currency
+10921   Overdue loans of agricultural enterprises - national currency
+10922   Overdue loans of entrepreneurs - national currency
+10923   Overdue loans of individuals – national currency
+10925   Miscellaneous loans – national currency
+10927   Miscellaneous loans – foreign currency
+10929   Overdue loans of state enterprises - foreign currency
+10931   Overdue loans of commercial enterprises – foreign currency
+10933   Overdue loans of agricultural enterprises – foreign currency
+10934   Overdue loans of entrepreneurs – foreign currency
+10935   Overdue loans of individuals – foreign currency
+10937   Miscellaneous overdue loans – national currency
+10939   Miscellaneous overdue loans – foreign currency
+10943   Loans of state enterprises in the course of legal proceedings – national
+        currency
+10945   Loans of commercial enterprises in the course of legal proceedings –
+        national currency
+10947   Loans of agricultural enterprises in the course of legal proceedings –
+        national currency
+10948   Loans of entrepreneurs in the course of legal proceedings - national
+        currency
+10949   Loans of individuals in the course of legal proceedings – national
+        currency
+10951   Miscellaneous loans in the course of legal proceedings – national
+        currency
+10957   Loans of state enterprises in the course of legal proceedings – foreign
+        currency
+10959   Loans of commercial enterprises in the course of legal proceedings –
+        foreign currency
+10961   Loans of agricultural enterprises in the course of legal proceedings –
+        foreign currency
+10962   Loans of entrepreneurs in the course of legal proceedings - foreign
+        currency
+10963   Loans of individuals in the course of legal proceedings – foreign
+        currency
+10965   Other loans in the course of legal proceedings – foreign currency
+10969   PL on loans and interbank placements in Tajikistan – national currency
+10971   PL on loans and interbank placements in Tajikistan – foreign currency
+10973   PL on loans and interbank placements abroad – national currency
+10975   PL on loans and interbank placements abroad – foreign currency
+10977   PL on loans of state enterprises – national currency
+10979   PL on loans of state enterprises –foreign currency
+10981   PL on loans of commercial enterprises – national currency
+10983   PL on loans of commercial enterprises – foreign currency
+10985   PL on loans of agricultural enterprises – national currency
+10987   PL on loans of agricultural enterprises – foreign currency
+10988   PL on loans of entrepreneurs - national currency
+10989   PL on loans of individuals – national currency
+10990   PL on loans of entrepreneurs - foreign currency
+10991   PL on loans of individuals – foreign currency
+10993   PL on miscellaneous loans – national currency
+10995   PL on miscellaneous loans – foreign currency
+11100   PROLONGED LOANS
+11101   Prolonged loans of commercial enterprises - national currency
+11103   Prolonged loans of commercial enterprises - foreign currency
+11105   Prolonged loans of agricultural enterprises - national currency
+11107   Prolonged loans of agricultural enterprises - foreign currency
+11109   Prolonged loans of state enterprises - national currency
+11111   Prolonged loans of state enterprises - foreign currency
+11112   Prolonged loans of entrepreneurs - national currency
+11113   Prolonged loans of individuals - national currency
+11114   Prolonged loans of entrepreneurs – foreign currency
+11115   Prolonged loans of individuals – foreign currency
+11117   Prolonged overdue loans of public enterprises - national currency
+11119   Prolonged overdue loans of commercial enterprises - national currency
+11121   Prolonged overdue loans of agricultural enterprises - national currency
+11122   Prolonged overdue loans of entrepreneurs - national currency
+11123   Prolonged overdue loans of individuals - national currency
+11125   Prolonged miscellaneous loans - national currency
+11127   Prolonged miscellaneous loans - foreign currency
+11129   Prolonged overdue loans of state enterprises - foreign currency
+11131   Prolonged overdue loans of commercial enterprises - foreign currency
+11133   Prolonged overdue loans of agricultural enterprises - foreign currency
+11134   Prolonged overdue loans of entrepreneurs – foreign currency
+11135   Prolonged overdue loans of individuals - foreign currency
+11137   Prolonged overdue miscellaneous loans - national currency
+11139   Prolonged overdue miscellaneous loans - foreign currency
+11141   Prolonged loans of public enterprises in the course of legal proceedings
+        - national currency
+11143   Prolonged loans of commercial enterprises in the course of legal
+        proceedings - national currency
+11145   Prolonged loans of agricultural enterprises in the course of legal
+        proceedings - national currency
+11146   Prolonged loans of entrepreneurs in the course of legal proceedings -
+        national currency
+11147   Prolonged loans of individuals in the course of legal proceedings -
+        national currency
+11149   Prolonged miscellaneous loans in the course of legal proceedings –
+        national currency
+11153   Prolonged loans of state enterprises in the course of legal proceedings
+        – foreign currency
+11155   Prolonged loans of commercial enterprises in the course of legal
+        proceedings – foreign currency
+11157   Prolonged loans of agricultural enterprises in the course of legal
+        proceedings – foreign currency
+11158   Prolonged loans of entrepreneurs in the course of legal proceedings -
+        foreign currency
+11159   Prolonged loans of individuals in the course of legal proceedings –
+        foreign currency
+11161   Prolonged miscellaneous loans in the course of legal proceedings –
+        foreign currency
+11177   PL on prolonged loans of public enterprises – national currency
+11179   PL on prolonged loans of public enterprises – foreign currency
+11181   PL on prolonged loans of commercial enterprises – national currency
+11183   PL on prolonged loans of commercial enterprises – foreign currency
+11185   PL on prolonged loans of agricultural enterprises – national currency
+11187   PL on prolonged loans of agricultural enterprises – foreign currency
+11188   PL on prolonged loans of entrepreneurs – national currency
+11189   PL on prolonged loans of individuals – national currency
+11190   PL on prolonged loans of entrepreneurs – foreign currency
+11191   LLP on prolonged loans of individuals – foreign currency
+11193   LLP on prolonged miscellaneous loans – national currency
+11195   LLP on prolonged miscellaneous loans – foreign currency
+11300   MORTGAGE LOANS
+11301   Mortgage loans of legal entities - national currency
+11303   Mortgage loans of legal entities - foreign currency
+11305   Mortgage loans of individuals - national currency
+11307   Mortgage loans of individuals, issued - foreign currency
+11309   Prolonged mortgage loans of legal entities - national currency
+11311   Prolonged mortgage loans of legal entities – foreign currency
+11313   Prolonged mortgage loans of individuals - national currency
+11315   Prolonged mortgage loans of individuals – foreign currency
+
+11317   Prolonged mortgage loans of legal entities in the course of legal
+        proceedings – national currency
+11319   Prolonged mortgage loans of legal entities in the course of legal
+        proceedings – foreign currency
+11321   Prolonged mortgage loans of legal entities in the course of legal
+        proceedings – national currency
+11323   Prolonged mortgage loans of legal entities in the course of legal
+        proceedings – foreign currency
+11325   Overdue mortgage loans of legal entities - national currency
+11327   Overdue mortgage loans of legal entities - foreign currency
+11329   Overdue mortgage loans of individuals - national currency
+11331   Overdue mortgage loans of individuals - foreign currency
+11333   Mortgage loans of legal entities in the course of legal proceedings -
+        national currency
+11335   Mortgage loans of legal entities in the course of legal proceedings -
+        foreign currency
+11337   Mortgage loans of individuals in the course of legal proceedings -
+        national currency
+11339   Mortgage loans of individuals in the course of legal proceedings -
+        foreign currency
+11391   PL on mortgage loans of legal entities - national currency
+11393   PL on mortgage loans of legal entities - foreign currency
+11395   PL on mortgage loans of individuals - national currency
+11397   PL on mortgage loans of individuals - foreign currency
+11500   LOANS on LETTERS OF CREDIT
+11501   Loans on letters of credit of enterprises – national currency
+11503   Loans on letters of credit of commercial enterprises – national currency
+11505   Loans on letters of credit of agricultural enterprises – national currency
+11506   Loans on letters of credit of entrepreneurs – national currency
+11507   Loans on miscellaneous letters of credit – national currency
+11509   Loans on letters of credit of leasing companies – national currency
+11511   Loans on letters of credit of public enterprises – foreign currency
+11513   Loans on letters of credit of commercial enterprises – foreign currency
+11515   Loans on letters of credit of agricultural enterprises – foreign currency
+11516   Loans on letters of credit of entrepreneurs – foreign currency
+11517   Loans on miscellaneous letters of credit – foreign currency
+11519   Loans on letters of credit of leasing companies – foreign currency
+11521   Loans on letters of credit under trust documents of state enterprises –
+        national currency
+11523   Loans on letters of credit under trust documents of commercial
+        enterprises – national currency
+11525   Loans on letters of credit under trust documents of agricultural
+        enterprises – national currency
+11526   Loans on letters of credit under trust documents to entrepreneurs –
+        national currency
+11527   Loans on other letters of credit under trust documents – national
+        currency
+11529   Loans on letters of credit under trust documents of leasing companies
+        – national currency
+11531   Loans on letters of credit under trust documents of state enterprises –
+        foreign currency
+11533   Loans on letters of credit under trust documents of commercial
+        enterprises – foreign currency
+11535   Loans on letters of credit under trust documents of agricultural
+        enterprises – foreign currency
+11536   Loans on letters of credit under trust documents of entrepreneurs –
+        foreign currency
+11537   Loans on miscellaneous of credit under trust documents – foreign
+        currency
+11539   Loans on letters of credit under trust documents of leasing companies
+        – foreign currency
+11541   Loans on local letters of credit under trust documents of state
+        enterprises – national currency
+11543   Loans on local letters of credit under trust documents of commercial
+        enterprises – national currency
+11545   Loans on local letters of credit under trust documents of agricultural
+        enterprises – national currency
+11546   Loans on local letters of credit under trust documents of entrepreneurs
+        – national currency
+11547   Loans on miscellaneous local letters of credit under trust documents –
+        national currency
+11549   Loans on local letters of credit under trust documents of leasing
+        companies – national currency
+11551   Loans on overdue letters of credit of state enterprises – national
+        currency
+11553   Overdue loans on letters of credit of commercial enterprises – national
+        currency
+11555   Overdue loans on letters of credit of agricultural enterprises – national
+        currency
+11556   Loans on overdue letters of credit of entrepreneurs – national currency
+11557   Overdue loans on miscellaneous letters of credit – national currency
+11559   Loans on overdue letters of credit of leasing companies – national
+        currency
+11561   Loans on overdue letters of credit of public enterprises – foreign
+        currency
+11563   Loans on overdue letters of credit of commercial enterprises – foreign
+        currency
+11565   Loans on overdue letters of credit of agricultural enterprises – foreign
+        currency
+11566   Loans on overdue letters of credit of entrepreneurs – foreign currency
+11567   Loans on overdue miscellaneous letters of credit – foreign currency
+11569   Loans on overdue letters of credit of leasing companies – foreign
+        currency
+11571   Loans on letters of credit of state enterprises in the course of legal
+        proceedings – national currency
+11573   Loans on letters of credit of commercial enterprises in the course of
+        legal proceedings – national currency
+11575   Loans on letters of credit of agricultural enterprises in the course of
+        legal proceedings – national currency
+11576   Loans on letters of credit of entrepreneurs in the course of legal
+        proceedings – national currency
+11577   Loans on miscellaneous letters of credit in the course of legal
+        proceedings – national currency
+11579   Loans on letters of credit of leasing companies in the course of legal
+        proceedings – national currency
+11581   Loans on letters of credit of state enterprises in the course of legal
+        proceedings – foreign currency
+11583   Loans on letters of credit of commercial enterprises in the course of
+        legal proceedings – foreign currency
+11585   Loans on letters of credit of agricultural enterprises in the course of
+        legal proceedings – foreign currency
+11586   Loans on letters of credit of entrepreneurs in the course of legal
+        proceedings – foreign currency
+11587   Loans on miscellaneous letters of credit in the course of legal
+        proceedings – foreign currency
+11589   Loans on letters of credit of leasing companies in the course of legal
+        proceedings – foreign currency
+11591   PL on loans on letters of credit of public enterprises
+11593   PL on loans on letters of credit of commercial enterprises
+11595   PL on loans on letters of credit of agricultural enterprises
+11596   PL on loans on letters of credit of entrepreneurs
+11597   PL on loans on miscellaneous letters of credit
+11599   PL on loans on letters of credit of leasing companies
+11700   BILLS RECEIVABLE
+11701   Bills of banks in Tajikistan -- national currency
+11703   Bills of banks in Tajikistan -- foreign currency
+11705   Bills of foreign banks -- national currency
+11707   Bills of foreign banks -- foreign currency
+11900   SECURITIES FOR TRADE
+11901   Certificates of the NBT for trade
+11905   Valuable debt securities (bonds) of the Government of Tajikistan for
+        trade
+11909   State treasury bills of Tajikistan for trade
+11911   Valuable debt securities of state enterprises issued for trade
+11915   Valuable debt securities of local Government issued for trade
+11917   Valuable debt securities of the CIS member states issued for trade
+11919   Valuable debt securities of the OECD member-states (Organization for
+        Economic Cooperation and Development) issued for trade
+11921   Valuable debt securities of other states issued for trade
+11923   Valuable debt securities issued by enterprises in the territory of
+        Tajikistan for trade
+11925   Valuable debt securities issued by enterprises outside Tajikistan for
+        trade
+11927   Valuable debt securities issued by banks in the territory of Tajikistan
+        for trade
+11929   Valuable debt securities issued by banks outside Tajikistan for trade
+11931   Valuable debt securities issued by non-bank credit institutions for
+        trade
+11933   Valuable debt securities lodged as collateral under REPO operations
+        for trade
+11935   Shares of state enterprises for trade
+11937   Shares of banks in the territory of Tajikistan for trade
+11939   Shares of banks outside Tajikistan for trade
+11941   Shares of non-bank credit institutions for trade
+11943   Shares of enterprises in the territory of Tajikistan for trade
+11945   Shares of enterprises outside Tajikistan for trade
+11947   Shares lodged as collateral under REPO operations for trade
+11999   Reserve for loss on securities for trade
+13100   SECURITIES FOR SALE
+13101   Certificates of the NBT – for sale
+13103   State bills of Tajikistan for sale
+13105   Valuable debt securities of the Government of Tajikistan for sale
+13107   Valuable debt securities of state enterprises issued for sale
+
+
+13109   Valuable debt securities issued by local Government for sale
+13111   Valuable debt securities of the CIS member-states issued for sale
+13113   Valuable debt securities of the OECD member-states issued for sale
+13115   Valuable debt securities of other states issued for sale
+13117   Valuable debt securities issued by enterprises in the territory of
+        Tajikistan for sale
+13119   Valuable debt securities issued by enterprises outside Tajikistan for
+        sale
+13121   Valuable debt securities issued by banks in the territory of Tajikistan
+        for sale
+13123   Valuable debt securities issued by banks outside Tajikistan for sale
+13125   Valuable debt securities of non-bank credit institutions issued for sale
+13127   Valuable debt securities lodged as collateral under REPO operations
+        for sale
+13129   Shares of state enterprises for sale
+13131   Shares of banks in the territory of Tajikistan for sale
+13133   Shares of banks outside Tajikistan for sale
+13135   Shares of non-bank credit institutions for sale
+13137   Shares of enterprises in the territory of Tajikistan for sale
+13139   Shares of enterprises outside Tajikistan for sale
+13141   Shares lodged as collateral for REPO operations for sale
+13199   Reserve for loss on securities for sale
+15100   SECURITIES WITH MARURITY DATE (INVESTMENTS)
+15101   Certificates of the NBT with maturity date
+15103   Valuable debt securities of the Government of Tajikistan with maturity
+        date
+15105   State treasury bills of Tajikistan with maturity date
+15107   Valuable debt securities of state enterprises with maturity date
+15109   Valuable debt securities of enterprises of Tajikistan issued with
+        maturity date
+15111   Valuable debt securities issued by enterprises outside Tajikistan with
+        maturity date
+15113   Valuable debt securities of local Government issued with maturity date
+15115   Valuable debt securities of the CIS member states issued with maturity
+        date
+15117   Valuable debt securities of the OECD member states issued with
+        maturity date
+15119   Valuable debt securities of other states issued with maturity date
+15121   Valuable debt securities of banks issued in the territory of Tajikistan
+        with maturity date
+15123   Valuable debt securities of banks issued outside Tajikistan with
+        maturity date
+15125   Valuable debt securities of non-bank credit institutions issued with
+        maturity date
+15127   Valuable debt securities lodged as collateral under REPO operations
+        with maturity date
+15129   Shares of state enterprises for long-term investments
+15131   Shares of banks in the territory of Tajikistan for long-term investments
+15133   Shares of banks outside Tajikistan for long-term investments
+15135   Shares of non-bank credit institutions for long-term investments
+15137   Shares of enterprises of Tajikistan for long-term investments
+15139   Shares of enterprises outside Tajikistan for long-term investments
+15141   Shares lodged as collateral under REPO operations for long-term
+        investments
+15199   Reserve for loss on securities for long-term investments
+15300   PRECIOUS METALS AND STONES FOR SALE
+15301   Precious metals
+15303   Jewels
+15305   Valuable coins
+15399   Reserve for loss on operations with precious metals and stones for sale
+15500   OPERATIONS IN FOREIGN CURRENCY
+15501   Revaluation of forward operations
+15503   Account of purchase of foreign currency on SPOT terms
+15505   Account of purchase of national currency on SPOT terms
+15507   Revaluation of SWAP operations
+15700   SETTLEMENTS BETWEEN HEAD OFFICE/BRANCHES AND
+        CREDIT INSTITUTIONS
+15701   Settlements between head office/branches – national currency
+15703   Settlements between head office/branches – foreign currency
+15705   Settlements between head office/branches – abroad
+15707   Settlements between credit institutions – national currency
+15709   Settlements between credit institutions –foreign currency
+15711   Remittances – national currency
+15713   Remittances – foreign currency
+15900   LAND, PREMISES OF INSTITUTION, FURNITURE AND
+        EQUIPMENT
+15901   Land
+15903   Land - estimated gain
+15905   Premises of institution - buildings under construction
+15907   Premises of institution – buildings
+15909   Accumulated depreciation charge of premises of institution – buildings
+15911   Premises of institution - buildings - estimated gain
+15913   Accumulated depreciation charge of premises of institution – buildings
+        – estimated gain
+15915   Rent titles and improvements
+15917   Accumulated depreciation charge of premises of institution - rent titles
+        and improvemens
+15919   Rent titles and improvements - abroad
+
+15921   Accumulated depreciation write-offs - rent titles and improvements -
+        abroad
+15923   Furniture, accessories and equipment
+15925   Accumulated depreciation charge - furniture, accessories and
+        equipment
+15927   Furniture, accessories and equipment - abroad
+15929   Accumulated depreciation charge - furniture, accessories and
+        equipment - abroad
+15931   Fixed capital stock let out on lease
+15933   Accumulated depreciation charge - fixed capital stock let out on lease
+15935   Received collateral for sale
+15937   Amortisation and depreciation – received collateral for sale
+15938   PL on received collateral for sale
+15939   Property received in rent
+15941   Amortisation and depreciation – property received in rent
+15943   Non-material assets
+15945   Amortization of non-material assets
+15947   Capital investments
+17500   OTHER ASSETS
+17501   Money resources for petty cash
+17503   Returned checks and other cash documents – national currency
+17505   Returned checks and other cash documents – foreign currency
+17507   Accounts receivable - national currency
+17508   PL- accounts receivable - national currency
+17509   Accounts receivable – foreign currency
+17511   PL – accounts receivable - foreign currency
+17513   Unused office stationery and other accessories
+17515   Books
+17517   Preliminary paid expenses in national currency
+17519   Preliminary paid expenses in foreign currency
+17521   Advance payment
+17531   Accrued interests receivable – national currency
+17532   PL - accrued interests receivable – national currency
+17533    Accrued interests receivable – foreign currency
+17534   PL - accrued interests receivable – foreign currency
+17535   Correspondent account of accrued interests – national currency
+17537   Correspondent account of accrued interests – foreign currency
+17539   Dividends receivable
+17541   Assets in closed or liquidated institutions - national currency
+17543   Assets in closed or liquidated institutions -foreign currency
+17545   PL – assets in closed or liquidated institutions
+17547   Cash shortage – national currency
+17548   PL - cash shortage – national currency
+17549   Cash shortage - foreign currency
+17550   PL - cash shortage - foreign currency
+17551   Accounts receivable before clarification - national currency
+17553   Accounts receivable before clarification - foreign currency
+17555   Different assets – national currency
+17557   Different assets – foreign currency
+17559   Advance surplus on tax
+17560   Postponed tax assets
+17561   Financial instruments
+17563   Frozen assets – national currency
+17565   Frozen assets – foreign currency
+17567   PL on frozen assets
+20000   LIABILITIES
+20200   DEPOSITS
+20202   Call deposits of residents - national currency
+20204   Call budgetary deposits of the Government – national currency
+20206   Call deposits of residents - foreign currency
+20208   Call budgetary deposits of the Government – foreign currency
+20212   Call deposits of non-residents – national currency
+20214   Call deposits of non-residents - foreign currency
+20216   Savings deposits of residents – national currency
+20218   Savings deposits of residents – foreign currency
+20220   Time deposits of residents – national currency
+20222   Time deposits of residents - foreign currency
+20226   Savings deposits of non-residents – national currency
+20228   Savings deposits of non-residents –foreign currency
+20230   Time deposits of non-residents – national currency
+20232   Time deposits of non-residents - foreign currency
+20240   SUBBORDINATED LOANS PAYABLE
+20241   Subordinated loans of banks in Tajikistan – national currency
+20242   Subordinated loans of banks in Tajikistan – foreign currency
+20245   Subordinated loans of foreign banks – national currency
+20246   Subordinated loans of foreign banks – foreign currency
+20247   Subordinated loans of non-bank credit institutions in Tajikistan –
+        national currency
+20248   Subordinated loans of non-bank credit institutions in Tajikistan –
+        foreign currency
+20260   ACCOUNTS PAYABLE TO THE GOVERNMENT
+20262   Accounts payable to the Government – national currency
+20264   Accounts payable to the Government – foreign currency
+20400   PAYABLE - NATIONAL BANK OF TAJIKISTAN
+20402   Accounts payable to National Bank of Tajikistan – national currency
+20406   Accounts payable to National Bank of Tajikistan – foreign currency
+20600   CORRESPONDENT ACCOUNTS, TIME PLACEMENTS AND
+        INTERBANK LOANS PAYABLE IN TAJIKISTAN
+20602   Correspondent accounts payable to banks in Tajikistan – national
+        currency
+20604   Correspondent accounts payable to banks in Tajikistan – foreign
+        currency
+20606   Interbank loans to banks in Tajikistan – national currency
+20608   Interbank loans to banks in Tajikistan – a foreign currency
+20610   Time placements of banks in Tajikistan – national currency
+20612   Time placements of banks in Tajikistan – foreign currency
+20614   Time placements of non-bank credit institutions in Tajikistan – national
+        currency
+20616   Time placements of non-bank credit institutions in Tajikistan – foreign
+        currency
+20618   Loans to non-bank credit institutions in Tajikistan - national currency
+20620   Loans to non-bank credit institutions in Tajikistan - foreign currency
+20660   LOANS PAYABLE ON REPO BASIS
+20662   Loans on Repo basis – national currency
+20664   Loans on Repo basis – foreign currency
+20800   CORRESPONDENT ACCOUNTS, TIME PLACEMENTS AND
+        INTERBANK LOANS PAYABLE
+20802   Correspondent accounts of foreign banks – national currency
+20804   Correspondent accounts of foreign banks – foreign currency
+20806   Time placements of foreign banks – national currency
+20808   Time placements of foreign banks – foreign currency
+20810   Interbank loans of foreign banks – national currency
+20812   Interbank loans of foreign banks – foreign currency
+20814   Interbank loans of foreign non-bank credit institutions - national
+        currency
+20816   Interbank loans of foreign non-bank credit institutions - foreign
+        currency
+20860   VALUABLE DEBT SECURITIES ISSUED BY INSTITUION
+20862   Valuable debt securities of institutions – national currency
+20864   Valuable debt securities of institutions - foreign currency
+22200   PAYABLE – MISCELLANEOUS
+22202   Correspondent accounts of non-bank credit institutions in Tajikistan –
+        national currency
+22204   Correspondent accounts of non-bank credit institutions in Tajikistan –
+        foreign currency
+22206   Liabilities on financial rent (leasing) - national currency
+22210   Liabilities on financial rent (leasing) - foreign currency
+22212   Correspondent accounts of foreign non-bank credit institutions –
+        national currency
+22214   Correspondent accounts of foreign non-bank credit institutions –
+        foreign currency
+22216   Liabilities to international financial institutions – national currency
+22218   Liabilities to international financial institutions – foreign currency
+22260   FINANCIAL INSTRUMENTS
+22262   Financial instruments
+22400   ACCEPTANCES PAYABLE
+22402   Acceptances of banks in Tajikistan -- national currency
+22404   Acceptances of banks in Tajikistan -- foreign currency
+22406   Acceptances of foreign banks -- national currency
+22408   Acceptances of foreign banks - foreign currency
+22600   SETTLEMENTS BETWEEN HEAD OFFICE/BRANCHES
+22602   Settlements between head office/branches – national currency
+22604   Settlements between head office/branches – foreign currency
+22606   Settlements between head office/branches – abroad
+22800   SETTLEMENTS BETWEEN CREDIT INSTITUTIONS
+22802   Settlements between credit institutions – national currency
+22804   Settlements between credit institutions – foreign currency
+24200   REMITTANCES
+24202   Remittances – national currency
+24204   Remittances – foreign currency
+24400   ACCRUED INTEREST AND OTHER COSTS PAYABLE
+24402   Accrued interests payable - national currency
+24404   Accrued interests payable - foreign currency
+24406   Profit tax payable
+24408   Accrued other costs payable - national currency
+24410   Accrued other costs - foreign currency
+24412   Correspondent account of accrued interests – national currency
+24414   Correspondent account of accrued interest – foreign currency
+24600   FOREIGN CURRENCY OPERATIONS
+24602   Revaluation of forward operations
+24604   Account of sale of foreign currency on SPOT terms
+24606   Account of sale of national currency on SPOT terms
+24608   Revaluation of SWAP operations
+24800   RECEIVED ADVANCE PAYMENT
+24802   Unrealized interest income - national currency
+24804   Unrealized interest income - foreign currency
+24806   Unrealized income at the expense of sale/exchange of assets
+24808   Other received non-earned income
+26200   OTHER LIABILITIES
+26202   Accounts payable - national currency
+26204   Accounts payable - foreign currency
+26206   Tax on wages, payable
+26208   Rent fee payable
+26210   Subscription fees to Social protection fund payable
+26212   Dividends payable
+26214   Dormant Interbank accounts - national currency
+26216   Dormant Interbank accounts - foreign currency
+26218   Dormant accounts of clients - national currency
+26220   Dormant accounts of clients - foreign currency
+26222   Accounts before clarification in national currency
+26224   Accounts before clarification in foreign currency
+26226   Other liabilities - national currency
+26228   Other liabilities - foreign currency
+26230   Other taxes payable to state budget
+26232   Preference shares with certain term
+26234   Surplus of cash and other values in national currency
+26236   Surplus of cash and other values in foreign currency
+26238   Pension payable
+26240   Fund for Board
+26242   Postponed tax liabilities
+26244   PL on contingent liabilities
+30000   CAPITAL
+30300   EQUITY CAPITAL
+30301   Paid equity capital – preference shares
+30303   Paid equity capital – ordinary shares
+30305   Retained profit/losses of last years
+30307   Profit/losses of last year
+30309   Reserve for future operations of institution
+30311   Reserve for insurance
+30313   Emergency reserve
+30315   Total reserve from profit
+30317   Total reserve from expense
+30600   SURPLUS OF CAPITAL
+30601   Surplus of capital
+31500   REVALUATION RESERVE
+31503   Reserve of revaluation of fixed capital
+31505   Reserve of revaluation of securities
+31507   Capital reserve – miscellaneous
+31700   PROFIT/LOSS OF CURRENT YEAR
+31701   Profit/losses of current year
+31900   QUALIFIED SUBORDINATED LOANS
+31901   Qualified subordinated loans
+40000   INCOME
+40200   INTEREST INCOME
+40202   Interest income – NBT
+40204   Interest income - other banks
+40206   Interest income – time placements
+40208   Interest income – subordinated loans
+40210   Subordinated income - interbank loans
+40212    Interest income of noт-bank credit institutions
+40214   Interest income from financial rent (leasing)
+40216   Interest income - loans of state enterprises
+40218   Interest income – loans of commercial enterprises
+40220   Interest income - loans of agricultural enterprises
+40221   Interest income - loans of entrepreneurs
+40222   Interest income - loans of individuals
+40224   Interest income – miscellaneous loans
+40226   Interest income and discount on securities for trade
+40228   Interest income and discount on securities for sale
+40230   Interest income and discount on securities with maturity date
+40232   Interest income of REPO operations
+40234   Interest income from overdraft
+40236   Interest income from mortgage loans
+40238   Interest income – miscellaneous
+40400   COMMISSION EARNINGS OF INSTITUTIONS
+40402   Commission earnings of institution
+40404   Commission earnings of institution on services to depository accounts
+40406   Commission earnings from remittances
+40600   COMMISSION                EARNINGS            FROM         BANKING
+        SERVICES/SERVICING FEE
+40602   Earnings from provided services of loans
+40606   Earnings from provided services of off-balance accounts
+40800   INCOME FROM SECURITIES AND PRECIOUS METALS
+40802   Income from increase of market cost of securities for trade
+40804   Income from increase of market cost of securities for sale
+40806   Income from increase of market cost of securities with maturity date
+40810   Income from increase of market cost of precious metals and stones
+40812   Income of sale of precious metals and stones
+42200   INCOME FROM FOREIGN CURRENCY OPERATIONS
+42202   Income from foreign currency operations
+42204   Income from forward operations
+42206   Income from SWAP of operations
+42208   Income from foreign currency revaluation
+42400   INCOME FROM RENT
+42402   Income from rent – own property
+42406   Income from rent – property acquired
+42600   INCOME FROM DIVIDENDS
+42602   Income from dividends - securities for trade
+42604   Income from dividends - securities for sale
+42606   Dividends on securities with maturity date
+42800   DIFFERENT INCOME
+42802   Income from return of written off assets
+42804   Income from sale or write-off of premises, furniture and equipment of
+        institution
+42806   Income from sale or write-off of real estate and other property, own
+        property or acquired
+42808   Income from sale of pledged assets
+42810   Income from claims in courts
+42812   Income from charity
+42814   Income from adjustment operations of last years
+42860   INCOME FROM OFF-BALANCE OPERATIONS
+42862   Income from off-balance operations
+42864   Income from trust and fiduciary transactions
+42894   Other incomes
+44200   INCOME FROM RESTORATION OF COST OF ASSETS
+44202   Income from expense of restoration of cost of interbank loans
+44203   Income from expense of restoration of cost of loans of non- bank credit
+        institutions
+44204   Income from expense of restoration of cost of loans
+44206   Income from expense of restoration of cost of prolonged loans
+44208   Income from expense of restoration of acquired bills
+44210   Income from expense of restoration of cost of financial rent (leasing)
+44212   Income from expense of restoration of cost of securities for trade
+44214   Income from expense of restoration of cost of securities for sale
+44216   Income from expense of restoration of cost of securities with maturity
+        date
+44218   Income from expense of restoration of cost of precious metals and
+        stones
+44220   Income from expense of restoration of cost of assets of closed banks or
+        liquidated banks
+44222   Income from expense of restoration of cost of other assets
+44224   Income from expense of cost restoration of overdraft
+44226   Income from expense of restoration of cost of mortgage loans
+44228   Income from expense of restoration of cost of acquired collateral for
+        sale
+44229   Income from expense of restoration of accounts receivable
+44230   Income from expense of restoration of accrued interest receivable
+
+44232   Income from expense of restoration of cash shortage
+44234   Income from expense of restoration of contingent liabilities
+44236   Income from expense of restoration of frozen assets
+
+44400   EXTRAORDINARY REVENUES
+44402   Extreme incomes
+50000   EXPENSES
+51100   INTEREST EXPENSES
+51101   Interest expenses on call deposits
+51103   Interest expenses on savings deposits
+51105   Interest expanses on bills payable – NBT
+51107   Interest expenses on time deposits
+51109   Interest expenses on correspondent accounts
+51111   Interest expanses on fixed placements
+51113   Interest expenses on interbank loans
+51115   Interest expenses on subordinated loans
+51117   Interest expenses on the REPO operations
+51119   Interest expenses on securities issued by bank
+51121   Interest expenses on non-bank credit institutions
+51123   Interest expenses on loans of international banks
+51125   Interest expanses on loans of international financial institutions
+51127   Interest expanses on financial rent (leasing)
+51129   Interest expanses on loans of the Government
+51195   Other interest expenses
+51500   FINANCIAL AND MISCELLANEOUS COSTS
+51501   Commission expenses on providing credit services
+51503   Commission expenses on off-balance operarations
+51595   Miscellaneous costs on services/payments
+51900   EXPENSES ON SECURITIES, PRECIOUS METALS AND STONES
+51901   Expenses on reduction of market cost of securities for trade
+51903   Expenses on reduction of market cost of securities for sale
+51905   Expenses on reduction of market cost of securities with maturity date
+51907   Expenses on reduction of market cost of precious metals and stones
+51909   Expenses on sale of precious metals and stones
+53100   EXPENSES ON FOREIGN CURRENCY OPERATIONS
+53101   Expenses from SPOT foreign currency operations
+53103   Expenses from forward operations
+53105   Expenses from SWAP of operations
+53107   Expenses on foreign currency revaluation
+53500   INDEMNIFICATION AND ADDITIONAL PAYMENTS
+53501   Salaries and wages
+53503   Additional payments - officials and employees
+53505   Subscriptions fees to Social protection fund
+53507   Expenses on medical services
+53595   Miscellaneous additional payments
+53700   PAYMENT OF PROFESSIONAL SERVICES
+53701   Remuneration to external auditors
+53703   Payment of consulting services on management
+53705   Remuneration of lawyers services
+53707   Expenses on trust operations
+53795   Other payments of professional services / regular payments
+53900   PENALTIES AND FINES
+53901   Penalties and fines - National Bank of Tajikistan
+53995   Penalties and fines – miscellaneous
+55100   TAXES AND LICENSES
+55101   Tax to road fund
+55103   Value-added tax
+55105   Registration fee of vehicles
+55107   Expenses on insurance of buildings of institution
+55109   Expenses on insurance of other property
+55195   Miscellaneous taxes and licences
+55500   DEPRECIATION CHARGE AND AMORTIZATION WRITE-OFFS
+55501   Depreciation charge of premises of institution
+55503   Depreciation charge of premises of institution - estimated gain
+55505   Amortization write-offs - rent and improvement titles
+55507   Amortization write-offs - rent and improvement titles - abroad
+55509   Depreciation charge - furniture, accessories and equipment
+55511   Depreciation charge - furniture, accessories and equipment - abroad
+55513   Expenses on depreciation– fixed capital leased
+55515   Expenses on depreciation - non-material assets
+55517   Expenses on depreciation of received collateral for sale
+57100   EXPENSES ON PL FORMATION AND RESERVES
+57101   PL on interbank loans
+57102   PL on loans of non-bank credit institution
+57103   PL on other loans
+57105   PL on prolonged loans
+57107   Expenses on total reserves
+57109   PL on overdraft
+57111   PL on financial rent (leasing)
+57113   PL on mortgage loans
+57115   PL on acquired bills
+57117   PL on bills for import and local bills
+57118   Discount on securities for trade
+57119   PL on securities for trade
+57120   Discount on securities for sale
+57121   PL on securities for sale
+57123   PL on precious metals and stones for trade
+57125   PL on securities with maturity date
+57126   Discount on securities before repayment date
+57127   PL on accounts receivable
+57128   PL on acquired collateral for sale
+57129   PL on deposits with closed banks or liquidated banks
+57130   PL on contingent liabilities
+57131   PL on frozen assets
+57133   Profit tax
+57134   PL – accrued interest receivable
+57135   PL – cash shortage
+57139   PL on other assets
+57500   DIFFERENT EXPENSES
+57501   Expenses on rent
+57503   Expenses - rent operations
+57505   Expenses on use of water, electricity and heating
+57507   Expenses on information technology
+57509   Expenses on repair and technical checkup
+57511   Expenses on fuel and combustive-lubricating materials
+57513   Travel and transportation expenses
+57515   Expenses on security services payment
+57517   Expenses on communication
+57519   Office stationery and other supplies
+57521   Expenses on subscription fees payment
+57523   Expenses on advertising and publicity
+57525   Entertainment allowances and expenses on cultural events
+57527   Membership fees and payments
+57529   Donations and charitable payments
+57531   Expenses on freight and courier service
+57533   Expenses connected with legal proceedings/acquisition of aasets
+57535   Expenses from sale or write-off of bank premises, furniture and
+        equipment
+57537   Expenses from sale or write-off of real estate and other property
+        acquired
+57539   Expenses from sale of pledged assets
+57541   Expenses from adjustment operations of last years
+57595   Miscellaneous expenses
+57700   EXTRAORDINARY EXPENSES
+57701   Extraordinary expenses
+90000   OFF-BALANCE ACCOUNTS
+90050   AUTHORIZED SHARE CAPITAL OF BANK
+90051   Authorized share capital – preference shares
+90053   Authorized share capital – ordinary shares
+90100   ISSUED LETTERS OF CREDIT
+90101   Local letters of credit for export/import, issued
+90103   Foreign letters of credit for export/import, issued
+90105   Prolonged local letters of credit for export/import, issued
+90107   Prolonged foreign letters of credit for export/import, issued
+90109   Local guarantee letters of credit, issued (stand-by)
+90111   Foreign guarantee letters of credit, issued (stand-by)
+90113   Renewed letters of credit for import/export (stand-by)
+90300   ACQUIRED LETTERS OF CREDIT
+90301   Local letters of credit for export/import, acquired
+90303   Foreign letters of credit for export/import, acquired
+90305   Prolonged letters of credit for export/import, acquired
+90307   Foreign prolonged letters of credit for export/import, acquired
+90309   Local guarantee letters of credit, acquired (stand-by)
+90311   Foreign guarantee letters of credit, acquired (stand-by)
+90313   Renewed letters of credit for export/import, acquired
+90500   BILLS FOR COLLECTION
+90501   Local bills for collection, acquired - internal
+90503   Foreign bills for collection, acquired - internal
+90505   Local bills for collection, acquired – external
+90507   Foreign bills for collection, acquired – external
+90509   Outstanding guarantees – acquired
+90700   OUTSTANDING ISSUED GUARANTEES
+90701   Outstanding issued guarantees
+90900   UNUSED CREDIT LINES
+90901   Unused credit lines
+90903   Unused credit lines on credit cards
+91100   FORWARD CURRENCY TRANSACTIONS
+91101    Forward purchase of foreign currency
+91103    Forward sale of foreign currency
+91 200   SWAP CURRENCY TRANSACTIONS
+91 201   Foreign currency purchase on SWAP terms
+91 203   Foreign currency sale on SWAP terms
+91301    Documents in custody
+91500    COLLATERAL
+91501    Collateral
+91700    UNSOLD TRAVELLER'S CHEQUES
+91701    Unsold traveller's cheques
+91900    DEPOSITS AND PAYMENTS, LATE/ACCEPTED
+91901    Deposits and payments late/accepted
+92 100   Interest SWAP
+92 101   Incoming interest SWAP
+92 103   Paid interest SWAP
+93101    Money resources and property, managed by institution
+93103    Underwriting obligations
+93300    OTHER OFF-BALANCE ACCOUNTS
+93301    Others off-balance accounts
+95100    ASSETS REALIZED WITH PROBABILITY OF RETURN
+95101    Assets realized with probability of return
+97100    SECURITIES
+97101    Securities acquired
+97101    Securities issued
+

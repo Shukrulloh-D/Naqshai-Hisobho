@@ -1,0 +1,203 @@
+300500	Profit equalization reserve of the Islamic credit institution – unrestricted investment accounts
+300501	Profit equalization reserve of the Islamic credit institution – unrestricted investment accounts of residents – national currency
+300503	Profit equalization reserve of the Islamic credit institution – unrestricted investment accounts of residents – foreign currency
+300505	Profit equalization reserve of the Islamic credit institution – unrestricted investment accounts of non-residents – national currency
+300507	Profit equalization reserve of the Islamic credit institution – unrestricted investment accounts of non-residents – foreign currency
+301900	Qualifying subordinated financing
+301901	Qualifying subordinated financing
+400000	Income
+400202	Income – NBT
+400204	Income from NBT Islamic certificates held for trading
+400206	Income from NBT Islamic certificates available for sale
+400208	Income from NBT Islamic certificates held to maturity
+400210	Income from NBT Islamic certificates at amortized cost
+400212	Income from NBT Islamic certificates at fair value through other comprehensive income
+400214	Income from NBT Islamic certificates at fair value through profit or loss
+400400	Income from correspondent/current accounts with other banks
+400402	Income from correspondent accounts with banks in Tajikistan
+400404	Income from correspondent accounts – abroad
+400600	Income from time placements
+400602	Income from time placements with banks in Tajikistan
+400604	Income from time placements with banks – abroad
+400800	Income from time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions
+400802	Income from time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan
+400804	Income from time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions – abroad
+402000	Income from interbank placements
+402002	Income from interbank placements with banks in Tajikistan
+402004	Income from interbank placements with foreign banks
+402006	Income from interbank placements with non-bank credit institutions in Tajikistan
+402008	Income from interbank placements with non-bank credit institutions – abroad
+402200	Income from subordinated financing
+402202	Income from subordinated financing to Islamic banks in Tajikistan
+402204	Income from subordinated financing to Islamic banks – abroad
+402206	Income from subordinated financing to Islamic microfinance organizations in Tajikistan
+402208	Income from subordinated financing to Islamic microfinance organizations – abroad
+402210	Income from subordinated financing to Islamic non-bank credit institutions in Tajikistan
+402212	Income from subordinated financing to Islamic non-bank credit institutions – abroad
+402400	Income from interbank financing
+402402	Income from interbank financing to banks in Tajikistan
+402404	Income from interbank financing to banks – abroad
+402406	Interbank financing to non-bank credit institutions
+402600	Income from Islamic repo investments
+402602	Income from Islamic repo investments
+402800	Income from overdraft financing
+402802	Income from overdrafts to commercial enterprises
+402804	Income from overdrafts to agricultural enterprises
+402806	Income from overdrafts to state-owned enterprises
+402808	Income from overdrafts to entrepreneurs
+402810	Income from overdrafts to individuals
+402812	Income from overdrafts – other
+404600	Income from unrestricted investment accounts
+404602	Profit from unrestricted investment accounts
+404800	Income from restricted investment accounts
+404802	Wakalah fee from restricted investment accounts
+404804	Profit from restricted investment accounts
+408222	Income from financing under letters of credit – other
+408244	Income from financing under letters of credit against trust receipts – other
+408400	Other financing income
+408402	Compensation payments
+408404	Operating lease income
+408406	Other income
+408600	Fee and commission income of the institution
+408602	Fee and commission income of the institution
+408606	Fee income from servicing investment accounts
+408612	Financing servicing income
+408802	Income and discount on securities held for trading
+408804	Income and discount on securities available for sale
+408806	Income and discount on securities held to maturity
+408808	Income from securities available for sale
+408810	Income from securities at amortized cost
+408812	Income from securities at fair value through other comprehensive income
+408814	Income from securities at fair value through profit or loss
+408820	Income from increase in market value of securities held to maturity
+408822	Income from increase in market value of securities at fair value through profit or loss
+408824	Income from increase in market value of precious metals and stones
+422402	Dividend income – investments held for trading
+422404	Dividend income – investments available for sale
+422406	Dividend income – investments held to maturity
+422408	Dividends on securities at fair value through other comprehensive income
+422410	Dividends on securities at fair value through profit or loss
+422602	Income from recovery of written-off assets
+422610	Income from lawsuits won
+424000	Income from recovery of unpaid accounts
+424002	Income from recovery of unpaid interbank financing
+424004	Income from recovery of unpaid financing to non-bank credit institutions
+424006	Income from recovery of unpaid financing
+424008	Income from recovery of unpaid restructured financing
+424010	Income from recovery of unpaid purchased bills
+424012	Income from recovery of unpaid finance leases (leasing)
+424014	Income from recovery of unpaid investments held for trading
+424016	Income from recovery of unpaid investments available for sale
+424018	Income from recovery of unpaid investments held to maturity
+424020	Income from recovery of unpaid precious metals and stones
+424022	Income from recovery of unpaid assets in closed or liquidated banks
+424024	Income from recovery of other unpaid assets
+424026	Income from recovery of unpaid overdrafts
+424028	Income from recovery of unpaid mortgage financing
+424030	Income from recovery of unpaid repossessed collateral held for sale
+424032	Income from recovery of unpaid receivables
+424034	Income from recovery of unpaid accrued income receivable
+424036	Income from recovery of unpaid cash shortages
+424038	Income from recovery of unpaid contingent liabilities
+424040	Income from recovery of unpaid frozen assets
+500000	Expenses: distributions to depositors and investment account holders
+500100	Expenses on demand deposits
+500101	Expenses on wadiah demand deposits of residents
+500103	Expenses on wadiah demand deposits of non-residents
+500105	Expenses on government budget wadiah demand deposits
+500107	Expenses on qard hasan demand deposits of residents
+500109	Expenses on qard hasan demand deposits of non-residents
+500111	Expenses on government budget qard hasan demand deposits
+500300	Expenses on savings deposits
+500301	Expenses on wadiah savings deposits of residents
+500303	Expenses on wadiah savings deposits of non-residents
+500305	Expenses on qard hasan savings deposits of residents
+500307	Expenses on qard hasan savings deposits of non-residents
+500309	Expenses on tawarruq savings deposits of residents
+500311	Expenses on tawarruq savings deposits of non-residents
+500313	Expenses on mudarabah savings deposits of residents
+500315	Expenses on mudarabah savings deposits of non-residents
+500500	Expenses on time deposits (savings)
+500501	Expenses on wadiah time deposits (savings) of residents
+500503	Expenses on wadiah time deposits (savings) of non-residents
+500505	Expenses on qard hasan time deposits (savings) of residents
+500507	Expenses on qard hasan time deposits (savings) of non-residents
+500509	Expenses on tawarruq time deposits (savings) of residents
+500511	Expenses on tawarruq time deposits (savings) of non-residents
+500513	Expenses on mudarabah time deposits (savings) of residents
+500515	Expenses on mudarabah time deposits (savings) of non-residents
+500700	Expenses on unrestricted investment accounts
+500701	Expenses on unrestricted investment accounts of residents
+500703	Expenses on unrestricted investment accounts of non-residents
+500900	Expenses on other deposits and similar liabilities
+500901	Expense on bills payable – NBT
+500903	Expense on correspondent accounts
+500905	Expense on time placements
+500907	Expense on interbank placements
+500909	Expense on subordinated financing
+500911	Expense on repo operations
+500913	Expense on securities issued by the bank
+500915	Expense on financing from non-bank credit institutions
+500917	Expense on financing from international banks
+500919	Expense on financing from international financial institutions
+500921	Expense on finance leases (leasing)
+500923	Expense on government financing
+500925	Other financing expenses
+501101	Commission expenses for financing servicing
+501301	Expense from decrease in market value of securities held for trading
+501303	Expense from decrease in market value of securities available for sale
+501305	Expense from decrease in market value of securities held to maturity
+501307	Expense from decrease in market value of securities at fair value through profit or loss
+501311	Expense from decrease in market value of precious metals and stones
+501313	Expense on the sale of precious metals and stones
+501700	Salaries and benefits
+501703	Additional benefits to officers and employees
+501711	Staff training
+501713	Training of Supervisory Board members
+501715	Training of Islamic Financial Services Committee members
+501907	Fees of Supervisory Board members
+501909	Fees of Islamic Financial Services Committee members
+503311	Zakat expenses
+503500	Depreciation and amortization
+503505	Amortization – leasehold rights (leased-in property)
+503507	Amortization – leasehold rights (leased-in property) – abroad
+503513	Depreciation – IT and office equipment
+503515	Depreciation – vehicles
+503517	Depreciation expense – fixed assets under operating ijarah
+503519	Depreciation – investment in ijarah assets – operating ijarah
+503700	Amortization of intangible assets
+503900	Impairment losses on property, equipment and intangible assets
+503901	Losses from decrease in market value of the institution's building
+503903	Losses from decrease in market value of the institution's building – revaluation surplus
+503905	Losses from decrease in market value of leased-in property
+503907	Losses from decrease in market value of leased-in property – abroad
+503909	Losses from decrease in market value – furniture, fixtures and equipment
+503911	Losses from decrease in market value – furniture, fixtures and equipment – abroad
+503913	Losses from decrease in market value – IT and office equipment
+503915	Losses from decrease in market value – vehicles
+503917	Losses from decrease in market value of fixed assets leased out
+503919	Losses from decrease in market value of investment in ijarah assets – operating ijarah
+503921	Losses from decrease in market value of finance ijarah receivable
+503923	Impairment losses on collateral held for sale
+503925	Impairment losses – intangible assets
+505100	Expenses for building the special fund and reserves
+505101	Special fund for interbank financing
+505103	Special fund for financing to non-bank credit institutions
+505105	Special fund for other financing
+505107	Special fund for restructured financing
+505115	Special fund for mortgage financing
+505123	Special fund for investments held for trading
+505125	Discount on investments available for sale
+505127	Special fund for investments available for sale
+505131	Special fund for investments held to maturity
+505133	Discount on securities held to maturity
+505153	Write-off of part of restructured financing
+505300	Expenses on off-balance-sheet operations
+505301	Expenses on off-balance-sheet operations
+505503	Other expenses on leased buildings
+900050	Authorized capital of the institution
+900107	Extended foreign export/import letters of credit issued
+901500	Late/accepted deposits (savings) and payments
+901501	Late/accepted deposits (savings) and payments
+901710	Restricted investment accounts
+901713	Restricted investment accounts

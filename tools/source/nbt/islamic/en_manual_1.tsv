@@ -1,0 +1,150 @@
+101017	Cash in other structural units – foreign currency
+105200	Time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions
+105201	Time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – national currency
+105203	Time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – foreign currency
+105205	Special fund for time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – national currency
+105207	Special fund for time placements with non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – foreign currency
+105300	Interbank financing receivable
+105500	Subordinated financing
+105700	Financing receivable under Islamic repo
+105701	Financing receivable under Islamic repo – national currency
+105703	Financing receivable under Islamic repo – foreign currency
+105705	Special fund for Islamic repo – national currency
+105707	Special fund for Islamic repo – foreign currency
+107000	Overdraft financing
+107069	Special fund for other overdrafts – national currency
+107071	Special fund for other overdrafts – foreign currency
+109000	Financing
+109069	Other restructured murabaha financing – national currency
+H:ФИНАНСИРОВАНИЕ ПО ТАВАРРУК (ТОВАРНЫЙ МУРОБАХА)	Tawarruq (commodity murabaha) financing
+111997	Overdue diminishing musharakah financing to individuals – national currency
+111999	Overdue diminishing musharakah financing to individuals – foreign currency
+117400	Acceptances receivable
+H:ЦЕННЫЕ БУМАГИ СО СРОКОМ ПОГАШЕНИЯ	Securities held to maturity
+H:ЦЕННЫЕ БУМАГИ ПО АМОРТИЗАЦИОННОЙ СТОИМОСТИ	Securities at amortized cost
+H:ЦЕННЫЕ БУМАГИ ПО РЕАЛЬНОЙ СТОИМОСТИ ПОСРЕДСТВОМ ОБЩИХ ДРУГИХ ДОХОДОВ (РСПОДД)	Securities at fair value through other comprehensive income (FVOCI)
+H:ЦЕННЫЕ БУМАГИ ПО РЕАЛЬНОЙ СТОИМОСТИ ПОСРЕДСТВОМ ПРИБЫЛЕЙ И УБЫТКОВ (РСППУ)	Securities at fair value through profit or loss (FVTPL)
+117807	Special reserve for precious metals and stones available for sale
+119000	Settlements between head office/branches and Islamic credit institutions
+119007	Settlements between Islamic credit institutions and credit institutions – national currency
+119009	Settlements between Islamic credit institutions and credit institutions – foreign currency
+119100	Land, premises, furniture and equipment
+119117	Accumulated amortization – leasehold rights and improvements (leased-in property)
+119119	Leasehold rights and improvements (leased-in property) – abroad
+119121	Accumulated amortization – leasehold rights (leased-in property) – abroad
+119129	Accumulated depreciation – furniture, fixtures and equipment – abroad
+119131	IT and office equipment
+119133	Accumulated depreciation – IT and office equipment
+119135	Vehicles
+119137	Accumulated depreciation – vehicles
+119139	Vehicles leased out
+119143	Investment in ijarah assets – operating ijarah (lease)
+119145	Accumulated depreciation – investment in ijarah assets – operating lease
+119151	Finance ijarah receivable
+119500	Assets acquired for Islamic financing contracts
+119501	Murabaha goods
+119503	Tawarruq goods
+119505	Investment in ijarah assets – finance ijarah
+119725	Accrued income receivable – national currency
+119727	Special fund – accrued income receivable – national currency
+119729	Accrued income receivable – foreign currency
+119731	Special fund – accrued income receivable – foreign currency
+119733	Contra account for accrued expenses payable – national currency
+119735	Contra account for accrued expenses payable – foreign currency
+200002	Wadiah demand deposits of residents – national currency
+200004	Wadiah demand deposits of residents – foreign currency
+200006	Wadiah demand deposits of non-residents – national currency
+200008	Wadiah demand deposits of non-residents – foreign currency
+200010	Government budget wadiah demand deposits – national currency
+200012	Government budget wadiah demand deposits – foreign currency
+200014	Qard hasan demand deposits of residents – national currency
+200016	Qard hasan demand deposits of residents – foreign currency
+200018	Qard hasan demand deposits of non-residents – national currency
+200020	Qard hasan demand deposits of non-residents – foreign currency
+200022	Government budget qard hasan demand deposits – national currency
+200024	Government budget qard hasan demand deposits – foreign currency
+200026	Wadiah savings deposits of residents – national currency
+200028	Wadiah savings deposits of residents – foreign currency
+200040	Wadiah savings deposits of non-residents – national currency
+200042	Wadiah savings deposits of non-residents – foreign currency
+200044	Qard hasan savings deposits of residents – national currency
+200046	Qard hasan savings deposits of residents – foreign currency
+200048	Qard hasan savings deposits of non-residents – national currency
+200060	Qard hasan savings deposits of non-residents – foreign currency
+200062	Tawarruq savings deposits of residents – national currency
+200064	Tawarruq savings deposits of residents – foreign currency
+200066	Tawarruq savings deposits of non-residents – national currency
+200068	Tawarruq savings deposits of non-residents – foreign currency
+200080	Mudarabah savings deposits of residents – national currency
+200082	Mudarabah savings deposits of residents – foreign currency
+200084	Mudarabah savings deposits of non-residents – national currency
+200086	Mudarabah savings deposits of non-residents – foreign currency
+200088	Wadiah time deposits of residents – national currency
+200200	Wadiah time deposits of residents – foreign currency
+200202	Wadiah time deposits of non-residents – national currency
+200204	Wadiah time deposits of non-residents – foreign currency
+200206	Qard hasan time deposits of residents – national currency
+200208	Qard hasan time deposits of residents – foreign currency
+200210	Qard hasan time deposits of non-residents – national currency
+200212	Qard hasan time deposits of non-residents – foreign currency
+200214	Tawarruq time deposits of residents – national currency
+200216	Tawarruq time deposits of residents – foreign currency
+200218	Tawarruq time deposits of non-residents – national currency
+200220	Tawarruq time deposits of non-residents – foreign currency
+200222	Mudarabah time deposits of residents – national currency
+200224	Mudarabah time deposits of residents – foreign currency
+200226	Mudarabah time deposits of non-residents – national currency
+200228	Mudarabah time deposits of non-residents – foreign currency
+200400	Unrestricted investment accounts
+200402	Unrestricted investment accounts of residents – national currency
+200404	Unrestricted investment accounts of residents – foreign currency
+200406	Unrestricted investment accounts of non-residents – national currency
+200408	Unrestricted investment accounts of non-residents – foreign currency
+200410	Profit equalization reserve – unrestricted investment accounts of residents – national currency
+200412	Profit equalization reserve – unrestricted investment accounts of residents – foreign currency
+200414	Profit equalization reserve – unrestricted investment accounts of non-residents – national currency
+200416	Profit equalization reserve – unrestricted investment accounts of non-residents – foreign currency
+200418	Investment risk reserve – unrestricted investment accounts of residents – national currency
+200420	Investment risk reserve – unrestricted investment accounts of residents – foreign currency
+200422	Investment risk reserve – unrestricted investment accounts of non-residents – national currency
+200424	Investment risk reserve – unrestricted investment accounts of non-residents – foreign currency
+200600	Subordinated financing payable
+200602	Subordinated financing from Islamic banks in Tajikistan – national currency
+200604	Subordinated financing from Islamic banks in Tajikistan – foreign currency
+200606	Subordinated financing from foreign Islamic banks – national currency
+200608	Subordinated financing from foreign Islamic banks – foreign currency
+200610	Subordinated financing from Islamic non-bank credit institutions in Tajikistan – national currency
+200612	Subordinated financing from Islamic non-bank credit institutions in Tajikistan – foreign currency
+202202	Correspondent accounts payable to banks in Tajikistan – national currency
+202204	Correspondent accounts payable to banks in Tajikistan – foreign currency
+202800	Interbank placements
+202802	Interbank placements of banks in Tajikistan – national currency
+202804	Interbank placements of banks in Tajikistan – foreign currency
+202806	Interbank placements of foreign banks – national currency
+202808	Interbank placements of foreign banks – foreign currency
+202810	Interbank placements of non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – national currency
+202812	Interbank placements of non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions in Tajikistan – foreign currency
+202814	Interbank placements of foreign non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions abroad – national currency
+202816	Interbank placements of foreign non-bank credit institutions, Islamic microfinance organizations and Islamic non-bank credit institutions abroad – foreign currency
+204000	Payable under Islamic repo
+204002	Payable under Islamic repo – national currency
+204004	Payable under Islamic repo – foreign currency
+204200	Islamic securities issued by the institution
+204202	Islamic securities issued by the institution – national currency
+204204	Islamic securities issued by the institution – foreign currency
+204402	Building lease liabilities – national currency
+204404	Building lease liabilities – foreign currency
+204406	Liabilities to international financial institutions – national currency
+204408	Liabilities to international financial institutions – foreign currency
+204410	Finance ijarah liabilities – national currency
+206200	Settlements between Islamic credit institutions
+206202	Settlements between Islamic credit institutions – national currency
+206204	Settlements between Islamic credit institutions – foreign currency
+206800	Accrued profit distributions and other expenses payable
+206802	Accrued profit distributions payable – national currency
+206804	Accrued profit distributions payable – foreign currency
+206812	Contra account for accrued income receivable – national currency
+206814	Contra account for accrued income receivable – foreign currency
+208486	Prepayment – security deposit (hamish jiddiyah) for murabaha transactions
+208488	Zakat payable
+208600	Charity payments

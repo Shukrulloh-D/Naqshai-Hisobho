@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Content-Length: 1837582
+Content-Type: application/pdf
+Server: Microsoft-IIS/10.0
+Strict-Transport-Security: max-age=2592000
+Content-Disposition: attachment; filename="________ _41 ___.PDF"; filename*=UTF-8''%D0%A4%D0%B0%D1%80%D0%BC%D0%BE%D0%B8%D1%88%D0%B8%20%E2%84%9641%20%D0%9D%D0%AF%D2%B2.PDF
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Permitted-Cross-Domain-Policies: none
+Permissions-Policy: geolocation=(), microphone=(), camera=()
+X-Powered-By: ASP.NET
+Date: Tue, 01 Dec 2026 04:22:38 GMT
+Set-Cookie: cookiesession1=678A8C3225BA407336FE707ADDF37268;Expires=Wed, 01 Dec 2027 04:21:10 GMT;Path=/;HttpOnly
+

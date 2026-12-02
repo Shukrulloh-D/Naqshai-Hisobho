@@ -1,0 +1,1273 @@
+110000 Short-term financial assets - domestic
+111000 Cash and cash equivalents
+111100 Cash on hand
+111110 Cash in national currency
+111120 Cash in foreign currency
+111130 Cheques in national currency
+111140 Cheques in foreign currency
+111141 Cheques in Russian rubles
+111142 Cheques in US dollars
+111143 Cheques in euros
+111200 Treasury Single Account (H YaKh) in national currency
+111210 TSA (H YaKh) republican budget (B J) in national currency
+111220 TSA (H YaKh) local budget (BM) in national currency
+111230 TSA (H YaKh) special accounts republican budget (B J) in national currency
+111231 TSA (H YaKh) special accounts republican budget (B J) in national currency – assets budgetary organizations (MTB)
+111239 TSA (H YaKh) special accounts republican budget (B J) in national currency – unidentified assets (MMN)
+111240 TSA (H YaKh) special accounts local budget (BM) in national currency
+111241 TSA (H YaKh) special accounts local budget (BM) in national currency – assets budgetary organizations (MTB)
+111249 TSA (H YaKh) special accounts local budget (BM) in national currency – unidentified assets (MMN)
+111250 TSA (H YaKh) personal accounts budgetary organizations (TB) in national currency
+111251 TSA (H YaKh) personal accounts special funds republican budget (B J) budgetary organizations in national currency
+111252 TSA (H YaKh) personal accounts special funds local budget (BM) budgetary organizations in national currency
+111253 TSA (H YaKh) personal accounts budgetary funds republican budget (B J) budgetary organizations in national currency
+111254 TSA (H YaKh) personal accounts budgetary funds local budget (BM) budgetary organizations in national currency
+111255 TSA (H YaKh) personal accounts budgetary funds Agencies social insurance and pensions (ASIN) in national currency
+111260 Account funds F H IA in national currency
+111270 Transit account republican budget (B J) in national currency
+111280 Assets for maintenance central apparata ASIN
+111300 Treasury Single Account (H YaKh) in foreign currency
+111310 TSA (H YaKh) republican budget (B J) in foreign currency
+111320 TSA (H YaKh) local budget (BM) in foreign currency
+111330 TSA (H YaKh) special accounts republican budget (B J) in foreign currency
+111340 TSA (H YaKh) special accounts local budget (BM) in foreign currency
+111350 TSA (H YaKh) personal accounts budgetary organizations in foreign currency
+111351 TSA (H YaKh) personal accounts budgetary organizations in foreign currency – B J
+111352 TSA (H YaKh) personal accounts budgetary organizations in foreign currency – special assets B J
+111353 TSA (H YaKh) personal accounts budgetary organizations in foreign currency – assets BM
+111354 TSA (H YaKh) personal accounts budgetary organizations in foreign currency – special assets BM
+111360 Transit account B J in foreign currency
+111400 Other accounts in national currency
+111410 Account funds privatization
+111420 Account funds capital stabilization (stability)
+111421 Account rezervnykh funds for construction important objects
+111430 Letters of credit in national currency
+111440 Account for receipt cash
+111441 Account for receipt cash B J
+111442 Account for receipt cash MM B J
+111443 Account for receipt cash assets BM
+111444 Account for receipt cash MM BM
+111450 Other accounts until clarification
+111490 Other accounts in national currency
+111491 Other accounts other organizations – national currency
+111492 Other accounts budgetary organizations
+111493 Accounts in Amonatbank for payments compensation and benefits
+111494 Accounts in Amonatbank for kreditovaniya individuals persons in within social programs
+111500 Other accounts in foreign currency
+111510 Letters of credit in foreign currency
+111520 Accounts for receipt cash in foreign currency
+111521 Accounts for receipt cash B J in foreign currency
+111522 Accounts for receipt cash MM B J in foreign currency
+111523 Accounts for receipt cash BM in foreign currency
+111524 Accounts for receipt cash MM BM in foreign currency
+111590 Other accounts in foreign currency
+111591 Assets other organizations in foreign currency
+111592 Other accounts TB in foreign currency
+111593 Unidentified accounts in foreign currency
+111600 Cash in transit
+111610 Cash in transit – in national currency
+111620 Cash in transit – in foreign currency
+111700 Cash equivalents
+111710 Deposits until demand in national currency (until 3 months)
+111711 National Bank of Tajikistan
+111712 Savings bank Tajikistan
+111713 Vnesheconombank
+111714 Other banks-depositories
+111720 Deposits until demand in foreign currency (until 3 months)
+111721 National Bank of Tajikistan
+111722 Savings bank Tajikistan
+111723 Vnesheconombank
+111724 Other banks-depositories
+111730 Other short-term market investments (until 3 months)
+111731 Dolgovye securities securities in national currency (until 3 months)
+112000 Short-term investments
+112100 Securities securities, other than shares
+112200 Issued loans
+112210 Issued loans – in national currency
+112220 Issued loans – in foreign currency
+112300 Shares
+112400 Technical insurance reserves
+112500 Time bank deposits in national currency
+112510 National Bank of Tajikistan
+112520 Savings bank Tajikistan
+112530 Vnesheconombank
+112540 Other banks-depositories
+112600 Time bank deposits in foreign currency
+112610 National Bank of Tajikistan
+112620 Savings bank Tajikistan
+112630 Vnesheconombank
+112640 Other banks-depositories
+113000 Accounts receivable payables/receivables
+113100 Accounts to receivable
+114000 Other accounts receivable payables/receivables
+114100 Accounts receivable payables/receivables, related with taxes and decisions about sanctions
+114200 Accounts receivable payables/receivables, related with tranzitnymi (transfertnymi) sredstvami
+114300 Accounts receivable payables/receivables, related with byudzhetnymi operations
+114310 Accounts receivable payables/receivables, related with interbudgetary operations
+114320 Accounts receivable payables/receivables, related with interagency operations
+114330 Accounts receivable payables/receivables, related with vnutri-vedomstvennymi operations
+114400 Accounts receivable payables/receivables, related with gifts (grants)
+114500 Interest and dividends to receivable
+114510 Interest to receivable – national currency
+114520 Dividends to receivable – national currency
+114530 Interest to receivable – foreign currency
+114540 Dividends to receivable – foreign currency
+114600 Accounts receivable payables/receivables employees
+114610 Accounts receivable payables/receivables podotchetnykh persons
+114620 Accounts receivable payables/receivables staff, related with wage platoy and other vyplatami
+114630 Accounts receivable payables/receivables, related with vyyavlennymi nedostachami
+114700 Rental payments to receivable
+114800 Current portion long-term accounts receivable payables/receivables
+114900 Accounts receivable payables/receivables for other operations
+115000 Issued advances
+115100 Issued advances for goods
+115200 Issued advances for performance works and provision services
+115300 Advances for lease
+115400 Advances for taxes
+115500 Treasury advances for compensatory payments, benefits, kreditovaniyu
+115510 Treasury advances for compensatory payments, benefits
+115520 Advances for kreditovanie individuals persons in within social programs for account funds B J
+115900 Other issued advances
+116000 Reserves for doubtful debts
+116100 Reserves for doubtful debts – accounts receivable payables/receivables
+116200 Reserves for doubtful debts – other accounts receivable payables/receivables
+120000 Short-term financial assets - external
+121000 Cash and cash equivalents
+121100 Cash on hand
+121110 Cash in foreign currency
+121120 Cash in national currency
+121130 Cheques in foreign currency
+121131 Cheques in Russian rubles
+121132 Cheques in US dollars
+121133 Cheques in euros
+121200 Treasury Single Account (H YaKh) in foreign currency
+121210 TSA (H YaKh) republican budget (B J) in foreign currency
+121220 TSA (H YaKh) local budget (BM) in foreign currency
+121230 TSA (H YaKh) special accounts B J in foreign currency
+121240 TSA (H YaKh) special accounts BM in foreign currency
+121250 TSA (H YaKh) personal accounts budgetary organizations in foreign currency
+121260 Transit account B J in foreign currency
+121300 Treasury Single Account (H YaKh) in national currency
+121310 TSA (H YaKh) republican budget (B J) in national currency
+121320 TSA (H YaKh) local budget (BM) in national currency
+121330 TSA (H YaKh) special accounts B J in national currency
+121340 TSA (H YaKh) special accounts BM in national currency
+121350 TSA (H YaKh) personal accounts budgetary organizations in national currency
+121360 Account funds F H IA in national currency
+121390 Transit account B J in national currency
+121400 Other accounts in foreign currency
+121500 Cash in transit
+121600 Cash equivalents
+121610 Deposits until demand in national currency (until 3 months)
+121620 Investments in short-term market investments (until 3 months)
+121621 Securities securities, other than shares
+122000 Short-term investments
+122100 Securities securities, other than shares
+122200 Issued loans
+122300 Shares
+122400 Technical insurance reserves
+122500 Time bank deposits
+122510 Time bank deposits in national currency
+122520 Time bank deposits in foreign currency
+123000 Accounts receivable payables/receivables
+123100 Accounts to receivable
+124000 Other accounts receivable payables/receivables
+124100 Accounts receivable payables/receivables, related with taxes and decisions about sanctions
+124200 Accounts receivable payables/receivables, related with perevodami (transfertami)
+124300 Accounts receivable payables/receivables, related with gifts (grants)
+124400 Interest to receivable
+124500 Dividends to receivable
+124600 Rental payments to receivable
+124700 Current portion long-term accounts receivable payables/receivables
+124900 Accounts receivable payables/receivables for other operations
+125000 Issued advances
+125100 Issued advances for goods
+125200 Issued advances for performance works and provision services
+125300 Advances for lease
+125400 Advances for taxes
+125900 Other advances
+126000 Reserves for doubtful debts
+126100 Reserves for doubtful debts – accounts receivable payables/receivables
+126200 Reserves for doubtful debts – other accounts receivable payables/receivables
+130000 Short-term non-financial assets
+131000 Tangible stocks
+131100 Strategic stocks
+131110 Reserve stocks energii
+131120 Prodovolstvennye stocks
+131200 Other oborotnye tangible stocks
+131210 Stationery goods and educational accessories
+131211 Household goods and inventory
+131212 Consumable materials
+131213 Soft inventory and uniform clothing
+131214 Products food
+131215 Medicinal assets, dressing materials
+131216 Fuel and lubricants materials
+131217 Fuel in podotchete voditeley
+131218 Use materialno-goods zapasov (ZMM)
+131219 Other goods, not classified to other categories
+131220 Work in progress proizvodstvo
+131230 Gotovaya produktsiya
+131240 Goods for pereprodazhi
+131250 Potreblyaemye biological assets
+140000 Long-term non-financial assets
+141000 Fixed assets
+141100 Buildings
+141110 Residential buildings (dormitories)
+141120 Non-residential buildings
+141200 Structures
+141210 Structures
+141220 Transfer devices
+141300 Machines and equipment
+141310 Transport assets
+141320 Other machines and equipment
+141400 Furniture, office equipment, tools, production and household inventory
+141500 Public amenities land
+142000 Accumulated depreciation fixed funds
+142100 Accumulated depreciation - buildings
+142110 Accumulated depreciation - residential buildings
+142120 Accumulated depreciation - non-residential buildings
+142200 Accumulated depreciation - structures
+142300 Accumulated depreciation - machines and equipment
+142310 Accumulated depreciation - transport assets
+142320 Accumulated depreciation - other machines and equipment
+142400 Accumulated depreciation - furniture, office equipment, tools, production and household inventory
+142500 Accumulated depreciation - public amenities land
+143000 Fixed assets to ustanovke
+143100 Buildings
+143110 Residential buildings (dormitories)
+143120 Non-residential buildings
+143200 Structures
+143210 Structures
+143220 Transfer devices
+143300 Machines and equipment
+143310 Transport assets
+143320 Other machines and equipment
+143400 Furniture, office equipment, tools, production and household inventory
+144000 Investments in nedvizhimost
+144100 Buildings
+144110 Residential buildings
+144120 Non-residential buildings
+144200 Structures
+144210 Structures
+144220 Transfer devices
+144300 Land
+145000 Accumulated depreciation investment real estate
+145100 Accumulated depreciation investment real estate - buildings
+145110 Accumulated depreciation investment real estate - residential buildings
+145120 Accumulated depreciation investment real estate - non-residential buildings
+145200 Accumulated depreciation investment real estate - structures
+145210 Accumulated depreciation investment real estate - structures
+145220 Accumulated depreciation investment real estate - transfer devices
+146000 Work in progress construction
+146100 Work in progress construction - buildings
+146110 Work in progress construction - residential buildings
+146120 Work in progress construction - non-residential buildings
+146200 Work in progress construction - structures
+146300 Work in progress construction - machines and equipment
+146310 Transport assets
+146320 Other machines and equipment
+147000 Biological assets
+147100 Animals (productive)
+147200 Plants (productive)
+147900 Other biological assets
+148000 Accumulated depreciation biological assets
+149000 Intangible assets
+149100 Software software
+149200 Veb-sayty
+149300 Patents
+149400 Copyright rights
+149500 Works literature and art
+149900 Other intangible assets
+150000 Accumulated depreciation intangible assets
+151000 Non-produced assets
+151100 Land
+151200 Subsoil
+151300 Other natural resources
+151400 Non-produced intangible assets
+151410 Goodwill
+151420 Patents, litsenzii, franshizy
+151430 Copyright rights
+151440 Tovarnye znaki
+151450 Right use land
+151460 Right razrabotki mestorozhdeniy and dobychi poleznykh iskopaemykh
+151470 Software software
+151490 Other non-produced intangible assets
+151500 Bibliotechnyy fund
+152000 Accumulated depletion natural resources
+152100 Accumulated depletion subsoil
+152200 Accumulated depletion other natural resources
+153000 Accumulated depreciation non-produced intangible assets
+154000 Valuables
+154100 Precious stones and metals
+154200 Kartiny, skulptury and t. p.
+154300 Jewelry products
+154900 Other valuables
+155000 Accumulated impairment assets
+155100 Accumulated impairment - fixed assets
+155110 Accumulated impairment - buildings
+155111 Accumulated impairment - residential buildings
+155112 Accumulated impairment - non-residential buildings
+155120 Accumulated impairment - structures
+155130 Accumulated impairment - machines and equipment
+155131 Accumulated impairment - transport assets
+155132 Accumulated impairment - other machines and equipment
+155140 Accumulated impairment - furniture, office equipment, tools, production and household inventory
+155150 Accumulated impairment - public amenities land
+155200 Accumulated impairment investment real estate
+155210 Accumulated impairment investment real estate - buildings
+155211 Accumulated impairment investment real estate - residential buildings
+155212 Accumulated impairment investment real estate - non-residential buildings
+155220 Accumulated impairment investment real estate - land
+155300 Accumulated impairment work in progress proizvodstva
+155310 Accumulated impairment - work in progress construction - buildings
+155311 Accumulated impairment - work in progress construction - residential buildings
+155312 Accumulated impairment - work in progress construction - non-residential buildings
+155320 Accumulated impairment - work in progress construction - structures
+155330 Accumulated impairment - work in progress construction - machines and equipment
+155331 Accumulated impairment - work in progress construction - transport assets
+155332 Accumulated impairment - work in progress construction - other machines and equipment
+155340 Accumulated impairment - work in progress construction - public amenities land
+155400 Accumulated impairment biological assets
+155410 Accumulated impairment - animals (productive)
+155420 Accumulated impairment - plants (productive)
+155490 Accumulated impairment - other biological assets
+155500 Accumulated impairment intangible assets
+155510 Accumulated impairment - software
+155520 Accumulated impairment - veb-sayty
+155530 Accumulated impairment - patents
+155540 Accumulated impairment - copyright rights
+155550 Accumulated impairment - works literature and art
+155590 Accumulated impairment - other intangible assets
+155600 Accumulated impairment non-produced assets
+155610 Accumulated impairment zemli
+155620 Accumulated impairment subsoil
+155630 Accumulated impairment other natural resources
+155640 Accumulated impairment non-produced intangible assets
+155641 Accumulated impairment gudvilla
+155642 Accumulated impairment patentov, litsenziy, franshiz
+155643 Accumulated impairment copyright prav
+155644 Accumulated impairment goods znakov
+155645 Accumulated impairment rights use land
+155690 Accumulated impairment other non-produced intangible assets
+160000 Long-term financial assets – domestic
+161000 Long-term investments
+161100 Securities securities, other than shares
+161200 Issued loans
+161210 Issued loans in national currency
+161220 Issued loans in foreign currency
+161300 Shares and other forms participation in equity
+161310 Investments in subsidiaries (controlled) enterprises
+161320 Investments in joint activity
+161330 Investments in consolidated enterprises
+161400 Technical insurance reserves
+161500 Time bank deposits in national currency
+161510 National Bank of Tajikistan
+161520 Savings bank Tajikistan
+161530 Vnesheconombank
+161540 Other banks-depositories
+161600 Time bank deposits in foreign currency
+161610 National Bank of Tajikistan
+161620 Savings bank Tajikistan
+161630 Vnesheconombank
+161640 Other banks-depositories
+162000 Discounts (discounts) and bonuses for dolgosrochnym investitsiyam
+162100 Discounts (discounts), related with securities securities, other than shares
+162200 Bonuses (surcharges), related with securities securities, other than shares
+163000 Long-term accounts receivable payables/receivables
+163100 Long-term accounts receivable payables/receivables buyers and customers
+163200 Long-term accounts receivable payables/receivables, related with financial lease
+163900 Other long-term accounts receivable payables/receivables
+163910 Long-term accounts receivable payables/receivables, related with interbudgetary operations
+163920 Long-term accounts receivable payables/receivables, related with interagency operations
+163930 Long-term accounts receivable payables/receivables, related with vnutri-vedomstvennymi operations
+164000 Reserves for doubtful debts
+170000 Long-term financial assets – external
+171000 Long-term investments
+171100 Securities securities, other than shares
+171200 Issued loans
+171300 Shares and other forms participation in equity
+171310 Investments in subsidiaries (controlled) enterprises
+171320 Investments in joint activity
+171330 Investments in consolidated enterprises
+171390 Investments in other enterprises
+171400 Technical insurance reserves
+171500 Time bank deposits in foreign currency
+172000 Discounts and bonuses, related with dolgosrochnymi investitsiyami
+172100 Discounts, related with securities securities, other than shares
+172200 Bonuses (surcharges), related with securities securities, other than shares
+173000 Long-term accounts receivable payables/receivables
+173100 Long-term accounts receivable payables/receivables buyers and customers
+173200 Long-term accounts receivable payables/receivables, related with financial lease
+173900 Other long-term accounts receivable payables/receivables
+174000 Reserves for doubtful debts – long-term accounts receivable payables/receivables
+180000 Monetary gold and SDR (SPZ)
+180100 Monetary gold
+180200 SDR (SPZ)
+200000 Portion 2. Liabilities
+210000 Short-term liabilities
+211000 Short-term liabilities – domestic
+211100 Accounts payable payables/receivables
+211110 Accounts to payment
+211120 Received advances
+211121 Predoplatnye receipts from tamozhennoy sluzhby
+211122 Neraskrytye kody payments TAMB « Amonatbank »
+211129 Other received advances
+211130 Vozvratnye deposits
+211140 Accounts to payment – vozvrashchennye assets TB for oshibochno ukazannym svedeniyam
+211190 Other accounts to payment
+211200 Short-term borrowed liabilities
+211210 Securities securities, other than shares
+211211 Treasury bills
+211212 Government bonds
+211220 Bank loans and loans
+211221 From National bank Republic Tajikistan
+211230 Other loans and loans
+211240 Current portion long-term borrowed liabilities
+211250 Loans (loans), received from republican budget
+211260 Loans (loans), received from local budget
+211300 Discounts (discounts), related with bonds and bills
+211400 Bonuses (surcharges), related with bonds
+211500 Short-term accrued liabilities
+211510 Wage pay to payable
+211520 Dividends to payable
+211530 Interest to payable
+211540 Trade union contributions to payable
+211541 Trade union contributions to payable – in respublikanskiy trade union
+211542 Trade union contributions to payable – in trade union organizations
+211550 Depositors to payable
+211560 Scholarships to payable
+211570 Otpusknye to payable
+211580 Accrued liabilities before podotchetnymi persons
+211590 Other accrued liabilities
+211591 Liabilities for vozvratu taxes nalogoplatelshchikam
+211599 Other accrued liabilities
+211600 Taxes to payable
+211610 Tax for gains to payable
+211620 VAT to payable
+211630 Aktsiznyy tax to payable
+211640 Tax for real property to payable
+211650 Tax users automobile roads to payable
+211660 Social tax with rabotnika to payable
+211670 Tax for revenue individuals persons to payable
+211680 Social tax with rabotodatelya to payable
+211681 1, 4% sanatorno-kurortnye
+211690 Other taxes to payable
+211700 Reserves predstoyashchikh expenses and payments
+211710 Reserves for garantiynomu obsluzhivaniyu
+211720 Reserves, related with sudebnymi iskami
+211730 Liability before fund stabilization
+211740 Liability before fund stroitelstva important objects
+211750 Short-term reserves for payable pensions
+211790 Other reserves
+211900 Other short-term liabilities
+211910 Liabilities, related with lease
+211920 Current portion liabilities for financial lease
+211930 Short-term interbudgetary accounts payable payables/receivables
+211940 Short-term interagency accounts payable payables/receivables
+211950 Short-term vnutri-vedomstvennaya accounts payable payables/receivables
+211960 Liability Treasury for transfer cash funds for lichnyy account budgetary organizations
+211961 Liability Treasury for transfer cash funds budgetary organizations — B J
+211962 Liability Treasury for transfer cash funds budgetary organizations — special assets
+211963 Liability Treasury before BM — budgetary assets — national currency
+211964 Liability Treasury before BM — special assets — national currency
+211965 Liability Treasury before other organizations — national currency
+211966 Liability ASIN for transfer cash funds budgetary organizations
+211970 Revenue future periods
+211971 Revenue future periods (liability before republican budget)
+211972 Revenue future periods (liability before local budget)
+211973 Revenue future periods (liability before ASIN)
+211980 Other liabilities before vnebyudzhetnymi fondami
+211981 Liabilities, which paid for account funds, received from government vnebyudzhetnykh fondov
+211982 Liabilities, which paid for account funds capital obyazatelnogo meditsinskogo insurance
+211983 Liabilities, related with okazaniem social aid population
+211990 Other short-term liabilities
+211991 Liabilities, related with vyplatoy compensation and benefits for account funds B J
+211992 Liabilities, related with lending in within programs social aid for account funds B J
+211999 Other short-term liabilities
+212000 Short-term liabilities — external
+212100 Accounts payable payables/receivables
+212110 Accounts to payment
+212120 Received advances
+212190 Other accounts to payment
+212200 Short-term borrowed liabilities
+212210 Securities securities, other than shares
+212220 Bank loans and loans
+212221 From World bank
+212222 From Asian bank development
+212223 From European union
+212230 Other loans and loans
+212231 External borrowings from other international organizations
+212232 External borrowings from other countries
+212233 External borrowings from suppliers
+212240 Current portion long-term borrowed liabilities
+212250 Loans (loans), received from republican budget
+212300 Discounts (discounts), related with bonds and bills
+212400 Bonuses (surcharges), related with bonds
+212500 Short-term accrued liabilities
+212510 Wage pay to payable
+212520 Dividends to payable
+212530 Interest to payable
+212540 Depositors to payable
+212590 Other accrued liabilities
+212900 Other short-term liabilities
+212910 Liabilities, related with lease
+212920 Current portion liabilities for financial lease
+212930 Revenue future periods
+212931 Revenue future periods (liability before governments foreign states)
+212932 Revenue future periods (liability before international organizations)
+212990 Other short-term liabilities
+212900 Liability Treasury for transfer cash funds
+213961 Liability Treasury before organizations — foreign currency
+220000 Long-term liabilities
+221000 Long-term liabilities — domestic
+221100 Securities securities, other than shares
+221110 Treasury bills
+221120 Government bonds
+221200 Bank loans and loans
+221210 From National bank Republic Tajikistan
+221300 Other loans and loans
+221310 Other types government zaymov
+221400 Liabilities, related with financial lease
+221500 Long-term reserves
+221510 Technical insurance reserves
+221520 Long-term reserves for payable pensions
+221600 Discounts (discounts), related with bonds and bills
+221700 Bonuses (surcharges), related with bonds
+221800 Revenue future periods
+221810 Revenue future periods (liability before republican budget)
+221820 Revenue future periods (liability before local budget)
+221890 Other revenue future periods
+221900 Other long-term liabilities
+221910 Analiticheskiy account for predoplatam Treasury in within social programs, svyazannykh with lending
+221930 Long-term interbudgetary accounts payable payables/receivables
+221940 Long-term interagency accounts payable payables/receivables
+221950 Long-term vnutri-vedomstvennaya accounts payable payables/receivables
+222000 Long-term liabilities — external
+222100 Securities securities, other than shares
+222200 Bank loans and loans
+222221 From World bank
+222222 From Asian bank development
+222223 From European union
+222300 Other loans and loans
+222310 External borrowings from other international organizations
+222320 External borrowings from other countries
+222330 External borrowings from suppliers
+222400 Liabilities, related with financial lease
+222500 Technical insurance reserves
+222600 Discounts, related with bonds and bills
+222700 Bonuses (surcharges), related with bonds
+222800 Revenue future periods
+222810 Revenue future periods (liability before governments foreign states)
+222820 Revenue future periods (liability before international organizations)
+222890 Other revenue future periods
+222900 Other long-term liabilities
+223000 Transit account for incoming cash flows
+223110 Transit account — budgetary assets B J in national currency
+223120 Transit account — special assets B J in national currency — assets budgetary organizations (MTB)
+223130 Transit account — assets local budget (BM) in national currency
+223140 Transit account — special assets BM in national currency — assets budgetary organizations (MTB)
+223150 Transit account — special assets B J in national currency — unidentified assets (MO)
+223160 Transit account — special assets BM in national currency — unidentified assets (MO)
+223170 Transit account — assets capital social protection population (F H IA)
+223180 Transit account — other accounts until clarification
+223190 Transit account — assets privatization
+223191 Transit account — other receipts (assets klientov)
+223192 Transit account — assets capital stabilization (stability)
+223193 Transit account — reserve assets for construction important objects
+224000 Transit accounts for incoming cash flows — foreign currency
+224100 Assets republican budget (B J) in foreign currency
+224200 Special assets B J in foreign currency
+224300 Assets local budget (BM) in foreign currency
+224400 Special assets BM in foreign currency
+300000 Portion 3. Chistye assets / capital
+310000 Invested capital
+310100 Invested capital — special assets (earmarked)
+310110 Special assets, earmarked for fixed assets
+310120 Special assets, earmarked for intangible assets
+310130 Special assets, earmarked for capital construction
+310140 Special assets, earmarked for other tseli
+310200 Invested capital — special assets (unallocated)
+310210 Special assets, unallocated for fixed assets
+310220 Special assets, unallocated for intangible assets
+310230 Special assets, unallocated for capital construction
+310300 Aktsionernyy capital
+310310 Obyknovennye shares
+310320 Privilegirovannye shares
+310330 Dopolnitelno oplachennyy capital
+310340 Sobstvennye vykuplennye shares
+320000 Reserves, related with revaluation — holding gains (losses)
+321000 Holding gains (losses) — fixed assets
+321100 Holding gains (losses) — buildings
+321110 Holding gains (losses) — residential buildings
+321120 Holding gains (losses) — non-residential buildings
+321200 Holding gains (losses) — structures
+321210 Holding gains (losses) — structures
+321220 Holding gains (losses) — transfer devices
+321300 Holding gains (losses) — machines and equipment
+321310 Holding gains (losses) — transport assets
+321320 Holding gains (losses) — other machines and equipment
+321400 Holding gains (losses) — furniture, office accessories, tools, production and household inventory
+321500 Holding gains (losses) — biological assets
+321600 Holding gains (losses) — intangible assets
+322000 Holding gains (losses) — stocks
+322100 Holding gains (losses) — strategic stocks
+322200 Holding gains (losses) — other stocks
+323000 Holding gains (losses) — valuables
+324000 Holding gains (losses) — non-produced assets
+324100 Holding gains (losses) — land
+324200 Holding gains (losses) — subsoil
+324300 Holding gains (losses) — other natural resources
+324400 Holding gains (losses) — non-produced intangible assets
+325000 Holding gains (losses) — financial assets
+325100 Holding gains (losses) — financial assets (domestic)
+325110 Holding gains (losses) — securities securities, other than shares
+325120 Holding gains (losses) — shares and other forms participation in equity
+325200 Holding gains (losses) — financial assets (external)
+325210 Holding gains (losses) — securities securities, other than shares
+325220 Holding gains (losses) — shares and other forms participation in equity
+325230 Holding gains (losses) — technical insurance reserves
+326000 Holding gains (losses) — monetary gold and SDR (SPZ)
+326100 Holding gains (losses) — monetary gold
+326200 Holding gains (losses) — SDR (SPZ)
+327000 Holding gains (losses) — liabilities
+327100 Holding gains (losses) — liabilities (domestic)
+327110 Holding gains (losses) — securities securities, other than shares
+327200 Holding gains (losses) — liabilities (external)
+327210 Holding gains (losses) — securities securities, other than shares
+327220 Holding gains (losses) — technical insurance reserves
+327230 Holding gains (losses) — liabilities, related with financial lease
+330000 Reserves, related with revaluation — other changes in volume
+331000 Other volume changes — fixed assets
+331100 Other volume changes — buildings
+331110 Other volume changes — residential buildings
+331120 Other volume changes — non-residential buildings
+331200 Other volume changes — structures
+331210 Other volume changes — structures
+331220 Other volume changes — transfer devices
+331300 Other volume changes — machines and equipment
+331310 Other volume changes — transport assets
+331320 Other volume changes — other machines and equipment
+331400 Other volume changes — furniture, office equipment, tools, production and household inventory
+331500 Other volume changes — biological assets
+331600 Other volume changes — intangible assets
+332000 Other volume changes — stocks
+332100 Other volume changes — strategic stocks
+332200 Other volume changes — other stocks
+333000 Other volume changes — valuables
+334000 Other volume changes — non-produced assets
+334100 Other volume changes — land
+334200 Other volume changes — subsoil
+334300 Other volume changes — other natural resources
+334400 Other volume changes — non-produced intangible assets
+335000 Other volume changes — work in progress construction
+336000 Other volume changes — financial assets
+336100 Other volume changes — financial assets (domestic)
+336110 Other volume changes — securities securities, other than shares
+336120 Other volume changes — shares and other forms participation in equity
+336200 Other volume changes — financial assets (external)
+336210 Other volume changes — securities securities, other than shares
+336220 Other volume changes — shares and other forms participation in equity
+336230 Other volume changes — technical insurance reserves
+337000 Other volume changes — monetary gold and SDR (SPZ)
+337100 Other volume changes — monetary gold
+337200 Other volume changes — SDR (SPZ)
+338000 Other volume changes — liabilities
+338100 Other volume changes — liabilities (domestic)
+338110 Other volume changes — securities securities, other than shares
+338120 Other volume changes — technical insurance reserves
+338200 Other volume changes — liabilities (external)
+338210 Other volume changes — securities securities, other than shares
+338220 Other volume changes — technical insurance reserves
+340000 Reserves, related with revaluation — korrektirovki, related with izmeneniem uchetnoy politiki
+350000 Other reserves
+350100 Fund stabilization (stability)
+350110 Reserve for construction important objects
+360000 Undistributed gains (losses)
+360100 Undistributed gains (losses) otchetnogo period
+360200 Undistributed gains (losses) proshlykh periods
+370000 Share menshinstva
+400000 Portion 4. Revenue
+410000 Revenue from neobmennykh operations
+411000 Taxes for revenue, gains and prirost equity
+411100 Payable fizicheskimi persons
+411110 Tax for dividends (dokhod from shares) individuals persons, withheld from source payments
+411120 Tax for interest individuals persons, withheld from source payments
+411130 Tax for revenue individual entrepreneurs
+411140 Minimum tax with individual entrepreneurs
+411150 Tax for revenue hired employees (individuals persons)
+411151 Tax for revenue hired employees — budgetary organizations
+411160 Tax for revenue non-residents — individuals persons
+411170 Tax with individual entrepreneurs for simplified system
+411180 Tax with individual entrepreneurs — users automobile roads
+411190 Other taxes, withheld with income, profit and increase equity individuals persons
+411200 Payable korporatsiyami and other enterprises
+411210 Tax for gains legal entities persons
+411220 Minimum tax with legal entities and individuals persons
+411230 Tax for dividends legal entities persons, withheld from source payments
+411240 Tax for interest legal entities persons, withheld from source payments
+411250 Tax with legal entities persons for simplified system
+411260 Tax with legal entities persons — users automobile roads
+411261 Tax with legal entities persons — users automobile roads (rezidenty)
+411262 Tax with legal entities persons — users automobile roads (nerezidenty)
+411270 Spetsialnaya sistema taxation for predprinimatelstva, svyazannogo with igrami
+411290 Other taxes, withheld with income, profit and increase equity legal entities persons
+411300 From special funds (fakticheskaya kaznacheyskaya gains organizations... services) gains from entrepreneurial activities budgetary organizations
+412000 Taxes for property
+412100 Periodicheskie taxes for real property
+412110 Tax for real property individuals persons
+412120 Tax for real property legal entities persons
+412200 Land tax
+412210 Land tax individuals persons
+412220 Land tax legal entities persons
+412300 Single tax for producers agricultural products
+412310 Single tax for producers agricultural products
+412320 Single tax with dekhkanskikh (fermerskikh) khozyaystv
+412390 Single tax with other persons
+412400 Tax for financial operations and operations with kapitalom
+412500 Tax with vladeltsev transportnykh funds
+412510 Tax for transport individuals and legal entities persons
+412900 Other taxes for property
+413000 Taxes for goods and services (kosvennye taxes)
+413100 Tax for added value (VAT)
+413110 Vnutrenniy VAT
+413120 External VAT
+413121 External VAT: neuderzhivaemyy, podlezhashchiy vychetu, soglasno printsipu taxation vozvrata from non-residents
+413200 Tax with sales
+413210 Tax with sales khlopkovogo volokna
+413220 Tax with sales aluminum
+413230 Tax for produktsiyu pererabotki aluminum
+413300 Excise duties
+413310 Domestic excise duties
+413311 Alcohol (denatured)
+413312 Alcoholic beverages
+413313 Tobacco products
+413314 Fuel and lubricants materials
+413315 Gasoline
+413316 Jewelry products from gold, white gold (platinum) or silver
+413319 Other domestic excise duties
+413320 External excise duties
+413321 Alcohol (denatured)
+413322 Alcoholic beverages
+413323 Tobacco products
+413324 Fuel and lubricants materials
+413325 Gasoline
+413326 Jewelry products from gold, white gold (platinum) or silver
+413329 Other external excise duties
+413400 Tax for gains fiskalnykh monopoliy
+413500 Tax for separate types services
+414000 Other taxes for polzovanie tovarami and permit for their use or for osushchestvlenie activities
+414100 Dopolnitelnye voznagrazhdeniya (bonusy)
+414200 Payments for right use (royalties)
+414210 Royalties from users subsoil
+414220 Royalties for right use vodoy
+414300 Tax for dobychu and use natural resources
+414400 State duty
+414410 Payments for patent and svidetelstvo
+414420 State duty
+414500 Litsenzionnye fees
+415000 Taxes for trade and international operations
+415100 Customs duty and other importnye fees
+415110 Customs duty
+415120 Eksportnaya duty for khlopkovoe volokno
+415200 Tax for operations with foreign valyutoy
+415300 Taxes for separate types services
+415900 Other taxes for trade and international operations
+416000 Other taxes
+416100 Payable tolko kommercheskimi enterprises
+416200 Payable other enterprises, other than kommercheskikh or neidentifitsiruemykh predpriyatiy
+416300 Taxes, not classified to other categories
+417000 Social taxes and membership contributions
+417100 Tax social security
+417110 Social tax with employees (budgetary organizations)
+417111 Social tax with employees
+417120 Social tax with employers (budgetary organizations)
+417121 Social tax with employers
+417200 Accrued contributions persons, not yavlyayushchikhsya naemnymi rabotnikami
+417300 Social tax with individual entrepreneurs
+417900 Other taxes and membership contributions for social needs
+418000 Donations (grants)
+418100 From pravitelstv foreign states
+418110 Current donations (grants)
+418120 Capital donations (grants)
+418200 From international organizations
+418210 Current donations (grants)
+418220 Capital donations (grants)
+418300 From other units sector state administration
+418310 Current
+418311 Assets, received in form targeted subsidies
+418312 Assets, received through settlements
+418320 Capital
+418321 Assets, received in form targeted subsidies
+418322 Assets, received through settlements
+418400 Refund predostavlennykh funds
+419000 Fines, penalties, forfeits
+419100 Fines
+419200 Penalties
+419300 Forfeits
+420000 Voluntary transfers, other than donations
+420100 Current voluntary transfers, other than donations
+420200 Capital voluntary transfers, other than donations
+421000 Other unspecified revenue
+421100 Refund funds capital stabilization (stability)
+440000 Revenue from obmennykh operations
+441000 Revenue from ownership
+441100 Interest
+441110 From National bank Republic Tajikistan
+441120 From other financial institutions
+441130 From other non-financial institutions
+441140 Interest for securities securities, other than shares
+441200 Dividends
+441210 From National bank Republic Tajikistan
+441220 From other financial institutions
+441230 From other non-financial institutions
+441300 Izyatiya from income kvazikorporatsiy
+441400 Revenue from ownership, peredannoy in maintenance holders insurance reserves
+441500 Revenue from land renty
+441900 Other revenue from ownership
+442000 Revenue from sales goods, performance works and provision services
+442100 Revenue from sales goods and performance works, osushchestvlyaemye rynochnymi uchrezhdeniyami
+442200 Revenue from services
+442210 For administrative services
+442220 For tamozhennye services
+442230 For forms pasportov
+442240 For aktsiznye marki
+442250 Registratsiya lekarstvennykh funds
+442260 Permit for rabotu foreign grazhdan
+442290 For other administrative services
+442300 Revenue from sales goods and performance works not market institutions
+442310 Receipts from podvedomstvennykh organizations
+442400 Revenue from uslovno ischislennoy sales goods and services
+442500 Receipts from sales fixed funds (account used through Treasury)
+442600 Receipts from sales intangible and non-produced assets (account used through Treasury)
+442900 Other revenue from sales goods, performance works and provision services
+443000 Other unspecified revenue
+443100 Refund funds capital stabilization (stability)
+443110 Revenue from obmena foreign currency
+444000 Refunds and discounts for sold goods, works and services
+444100 Refunds and discounts for sold goods, works and services market institutions
+444200 Refunds and discounts for sold goods, works and services not market institutions
+450000 Revenue from revaluation — holding gains
+451000 Holding gains — non-financial assets
+451100 Holding gains — buildings
+451110 Holding gains — residential buildings
+451120 Holding gains — non-residential buildings
+451200 Holding gains — structures
+451210 Holding gains — structures
+451220 Holding gains — transfer devices
+451300 Holding gains — machines and equipment
+451310 Holding gains — transport assets
+451320 Holding gains — other machines and equipment
+451400 Holding gains — furniture, office accessories, tools, production and household inventory
+451500 Holding gains — biological assets
+451600 Holding gains — intangible assets
+451700 Holding gains — stocks
+451710 Holding gains — strategic stocks
+451720 Holding gains — other stocks
+451800 Holding gains — valuables
+452000 Holding gains — non-produced assets
+452100 Holding gains — land
+452200 Holding gains — subsoil
+452300 Holding gains — other natural resources
+452400 Holding gains — non-produced intangible assets
+453000 Holding gains — financial assets (domestic)
+453100 Holding gains — cash assets in cash on hand in foreign currency
+453200 Holding gains — cheques in foreign currency
+453300 Holding gains — other accounts in foreign currency
+453400 Holding gains — bank deposits in foreign currency
+453500 Holding gains — investments
+454000 Holding gains — financial assets (external)
+454100 Holding gains — cash assets in cash on hand in foreign currency
+454110 Holding gains — cash assets in foreign currency
+454120 Holding gains — cheques in foreign currency
+454200 Holding gains — Treasury Single Account (TSA) in foreign currency
+454210 Holding gains — TSA republican budget in foreign currency
+454220 Holding gains — TSA local budget in foreign currency
+454230 Holding gains — TSA special accounts republican budget in foreign currency
+454240 Holding gains — TSA special accounts local budget in foreign currency
+454250 Holding gains — TSA personal accounts budgetary organizations in foreign currency
+454260 Holding gains — TSA transit accounts republican budget in foreign currency
+454300 Holding gains — other accounts in foreign currency
+454400 Holding gains — investments
+454410 Holding gains — securities securities, other than shares
+454420 Holding gains — loans and loans
+454430 Holding gains — shares and other forms participation in equity
+454500 Holding gains — technical insurance reserves
+454600 Holding gains — bank deposits in foreign currency
+454700 Holding gains — accounts receivable payables/receivables
+455000 Holding gains — monetary gold and SDR (SPZ)
+455100 Holding gains — monetary gold
+455200 Holding gains — SDR (SPZ)
+456000 Holding gains — liabilities (domestic)
+456100 Holding gains — accounts payable payables/receivables
+457000 Holding gains — liabilities (external)
+457100 Holding gains — accounts payable payables/receivables
+457200 Holding gains — securities securities, other than shares
+457300 Holding gains — bank loans and loans
+457400 Holding gains — other loans and loans
+457500 Holding gains — technical insurance reserves
+457600 Holding gains — liabilities, related with financial lease
+460000 Revenue from revaluation — other changes in volume
+461000 Other volume changes — non-financial assets
+461100 Other volume changes — buildings
+461110 Other volume changes — residential buildings
+461120 Other volume changes — non-residential buildings
+461200 Other volume changes — structures
+461210 Other volume changes — structures
+461220 Other volume changes — transfer devices
+461300 Other volume changes — machines and equipment
+461310 Other volume changes — transport assets
+461320 Other volume changes — other machines and equipment
+461400 Other volume changes — furniture, office accessories, tools, production and household inventory
+461500 Other volume changes — biological assets
+461600 Other volume changes — intangible assets
+461700 Other volume changes — stocks
+461710 Other volume changes — strategic stocks
+461720 Other volume changes — other stocks
+461800 Other volume changes — valuables
+462000 Other volume changes — non-produced assets
+462100 Other volume changes — land
+462200 Other volume changes — subsoil
+462300 Other volume changes — other natural resources
+462400 Other volume changes — non-produced intangible assets
+463000 Other volume changes — financial assets (domestic)
+463100 Other volume changes — cash assets in cash on hand
+463200 Other volume changes — TSA in national currency
+463300 Other volume changes — other accounts in national currency
+463400 Other volume changes — other accounts in foreign currency
+463500 Other volume changes — investments
+463510 Other volume changes — securities securities, other than shares
+463520 Other volume changes — loans and loans
+463530 Other volume changes — shares and other forms participation in equity
+463540 Other volume changes — technical insurance reserves
+463550 Other volume changes — bank deposits
+463600 Other volume changes — accounts receivable payables/receivables buyers
+463700 Other volume changes — other accounts receivable payables/receivables
+464000 Other volume changes — financial assets (external)
+464100 Other volume changes — cash assets in cash on hand
+464200 Other volume changes — TSA in foreign currency
+464300 Other volume changes — other accounts in foreign currency
+464400 Other volume changes — investments
+464410 Other volume changes — securities securities, other than shares
+464420 Other volume changes — loans and loans
+464430 Other volume changes — shares and other forms participation in equity
+464440 Other volume changes — technical insurance reserves
+464450 Other volume changes — bank deposits
+464500 Other volume changes — accounts receivable payables/receivables buyers
+464600 Other volume changes — other accounts receivable payables/receivables
+465000 Other volume changes — monetary gold and SDR (SPZ)
+465100 Other volume changes — monetary gold
+465200 Other volume changes — SDR (SPZ)
+466000 Other volume changes — liabilities (domestic)
+466100 Other volume changes — accounts payable payables/receivables
+466200 Other volume changes — securities securities, other than shares
+466300 Other volume changes — bank loans and loans
+466400 Other volume changes — other accounts payable payables/receivables
+466500 Other volume changes — technical insurance reserves
+466600 Other volume changes — liabilities, related with financial lease
+467000 Other volume changes — liabilities (external)
+467100 Other volume changes — accounts payable payables/receivables
+467200 Other volume changes — securities securities, other than shares
+467300 Other volume changes — bank loans and loans
+467400 Other volume changes — other accounts payable payables/receivables
+467500 Other volume changes — technical insurance reserves
+467600 Other volume changes — liabilities, related with financial lease
+500000 Expenses
+510000 Vyplata wage platy employees
+510100 Wage pay in cash form
+510200 Wage pay in in-kind form
+510300 Bonuses
+510400 Voznagrazhdenie for trud
+510900 Other payments employees
+511000 Otchisleniya / accrued summy for social needs
+511100 Sotsialnoe insurance
+511200 Meditsinskoe insurance
+511900 Other gosudarstvennoe insurance
+512000 Use goods and services
+512100 Use goods
+512110 Stationery goods and educational accessories
+512120 Household goods and inventory
+512130 Consumable materials
+512140 Other equipment and uniform clothing, soft inventory
+512150 Products food
+512160 Medicinal assets, dressing materials
+512170 Other predmety, not classified to other categories
+512180 Sebestoimost prodannykh goods, works and services
+512190 Produced and nakladnye expenses (KhIB)
+512200 Use technical goods
+512210 Technical goods voennogo naznacheniya
+512300 Use topliva and smazochnykh materialov
+512310 Gasoline
+512320 Dizelnoe fuel (solyarka)
+512330 Kerosin
+512340 Mazut
+512350 Avtomobilnoe maslo
+512390 Other toplivnye materials
+512400 Current expenses, for except remonta
+512410 Expenses for lease
+512420 Obuchenie and perepodgotovka employees
+512430 Predstavitelskie expenses
+512440 Izgotovlenie nagrad, udostovereniy, medaley, monet and pokupka podarkov
+512450 Expenses for sluzhebnye komandirovki
+512460 Expenses for reklamu and sodeystvie prodazham
+512470 Expenses for storage and perevozku
+512480 Expenses for garantiynoe services
+512490 Other current expenses, not classified to other categories
+512500 Expenses for current repairs
+512510 Expenses for current repairs — buildings and structures
+512520 Expenses for current repairs — dorogi
+512530 Expenses for current repairs — transport assets and tyazhelaya tekhnika
+512540 Expenses for current repairs — ofisnaya furniture and office technical equipment
+512590 Technical services and current repairs, not classified to other categories
+512600 Expenses for services
+512610 Services spetsialistov, nanyatykh for performance konkretnykh works and services
+512620 Services, related with izdatelskoy / poligraficheskoy deyatelnostyu, publikatsiey novostey or inoy informatsii in SMI
+512630 Services, related with ustanovkoy technical ustroystv and equipment
+512640 Payment labor employees tekhnicheskogo and service staff
+512641 Payment labor tekh. and service staff organov general government and budgetary institutions
+512642 Uplata social tax in fund social protection population
+512690 Other services, not classified to other categories
+512700 Expenses for utilities services
+512710 Elektroenergiya
+512720 Gaz
+512730 Otoplenie
+512740 Vyvoz otkhodov (musora)
+512750 Water supply
+512760 Avtonomnye sistemy otopleniya
+512765 Other utilities services, not classified to other categories
+512770 Payments for services communications
+512771 Services communications
+512772 Ustanovka funds communications
+512773 Pochtovye services
+512779 Other services communications, not classified to other categories
+512800 Banking services
+512810 Expenses for konvertatsiyu foreign currency
+512820 Expenses for banking services
+512900 Use other goods, works and services, not otnesennykh to other categories
+513000 Use osnovnogo equity
+513100 Expenses for depreciation fixed funds
+513200 Expenses for depreciation produced intangible assets
+513300 Expenses for depreciation non-produced intangible assets
+513400 Expenses for istoshcheniyu natural resources
+514000 Interest
+514100 Nerezidentam
+514110 For securities securities, other than shares
+514200 Residents, for except sector general government
+514210 Financial uchrezhdeniyam sector general government
+514220 Natsionalnomu banku Tajikistan
+514230 For securities securities, other than shares
+514290 Other residents, for except units sector general government
+514300 Other units sector general government
+514310 For securities securities, other than shares
+515000 Subsidii
+515100 Government corporations (organizations)
+515110 Government non-financial corporations (organizations)
+515111 Podvedomstvennym enterprises
+515119 Other government non-financial corporations (organizations)
+515120 Government financial corporations (organizations)
+515200 Private enterprises
+515210 Private non-financial enterprises
+515220 Private financial enterprises
+516000 Donations
+516100 Inostrannym pravitelstvam
+516110 Current
+516120 Capital
+516200 International organizations
+516210 Current
+516211 Mezhgosudarstvennym and international organizations
+516219 Other organizations
+516220 Capital
+516221 International governmental bodies and international organizations
+516222 Mnogonatsionalnym governmental bodies
+516223 Not classified to other categories
+516300 Other units sector state administration
+516310 Current
+516311 In tselevye (special) fondy
+516312 For vzaimoraschetov
+516313 Donations Treasury for current payments
+516314 Donations local units Treasury for current payments
+516320 Capital
+516321 Donations Treasury for current payments
+516322 Donations local units Treasury for current payments
+516323 For increase charter capital
+516329 Other
+516400 Refund received funds
+517000 Social benefits
+517100 Benefits, related with sotsialnym obespecheniem
+517110 Benefits social security in cash form
+517111 Pensii
+517120 Benefits social security in in-kind form
+517200 Benefits social aid
+517210 Benefits
+517220 Kompensatsionnye payments population
+520000 Other expenses
+521000 Expenses, related with property, other than protsentov
+521100 Expenses, related with property, peredannym in maintenance holders insurance reserves
+521200 Expenses for land rente
+522000 Other miscellaneous expenses — current
+522100 Scholarships
+522200 Compensation
+522210 Compensation for products food
+522220 Compensation for other goods
+522300 Fines and penalties
+522400 Transfers
+522410 Transfers nekommercheskim organizations
+522420 Edinovremennaya kompensatsiya
+522430 Transfers, not classified to other categories
+522500 Current taxes
+522510 Tax for real property
+522520 Tax users automobile roads
+522530 Transportnyy tax
+522540 Payments in budget from income from entrepreneurial activities
+522600 Expenses for insurance imushchestva
+522610 Expenses for insurance buildings
+522620 Expenses for insurance equipment
+522900 Other miscellaneous expenses, not classified to other categories
+522910 Expenses for formation capital stabilization
+522920 Expenses for formation rezerva for construction important buildings
+522930 Earmarked assets, otnosyashchiesya to spetsialnym sredstvam for vyshestoyashchikh organizations
+522940 Refund tax for added value (VAT)
+523000 Other miscellaneous expenses — capital
+523100 Capital domestic transfers government non-financial organizations
+523200 Capital domestic transfers government financial organizations
+523300 Capital domestic transfers private non-financial enterprises
+523400 Capital domestic transfers private financial enterprises
+523900 Capital domestic transfers, not classified to other categories
+530000 Losses from revaluation — holding ubytki
+531000 Holding losses — non-financial assets
+531100 Holding losses — buildings
+531110 Holding losses — residential buildings
+531120 Holding losses — non-residential buildings
+531200 Holding losses — structures
+531210 Holding losses — structures
+531220 Holding losses — transfer devices
+531300 Holding losses — machines and equipment
+531310 Holding losses — transport equipment
+531320 Holding losses — other machines and equipment
+531400 Holding losses — furniture, office accessories, tools, production and household inventory
+531500 Holding losses — biological assets
+531600 Holding losses — intangible assets
+531700 Holding losses — stocks
+531710 Holding losses — strategic stocks
+531720 Holding losses — other stocks
+531800 Holding losses — valuables
+532000 Holding losses — non-produced assets
+532100 Holding losses — land
+532200 Holding losses — subsoil
+532300 Holding losses — other natural resources
+532400 Holding losses — non-produced intangible assets
+533000 Holding losses — domestic financial assets
+533100 Holding losses — cash assets in cash on hand in foreign currency
+533200 Holding losses — cheques in foreign currency
+533300 Holding losses — other accounts in foreign currency
+533400 Holding losses — bank deposits in foreign currency
+533500 Holding losses — accounts receivable payables/receivables
+533600 Holding losses — investments
+534000 Holding losses — external financial assets
+534100 Holding losses — cash assets in cash on hand in foreign currency
+534110 Holding losses — cash assets in foreign currency
+534120 Holding losses — cheques in foreign currency
+534200 Holding losses — TSA (Treasury Single Account) in foreign currency
+534210 Holding losses — TSA republican budget in foreign currency
+534220 Holding losses — TSA local budget in foreign currency
+534230 Holding losses — TSA special accounts resp. budget in foreign currency
+534240 Holding losses — TSA special accounts local budget in foreign currency
+534250 Holding losses — TSA personal accounts budgetary organizations in foreign currency
+534260 Holding losses — perekhodnyy account republican budget in foreign currency
+534300 Holding losses — other accounts in foreign currency
+534400 Holding losses — investments
+534410 Holding losses — securities securities, other than shares
+534420 Holding losses — loans and loans
+534430 Holding losses — shares and other forms participation in equity
+534440 Holding losses — technical insurance reserves
+534450 Holding losses — bank deposits in foreign currency
+534460 Holding losses — accounts receivable payables/receivables
+534470 Holding losses — expenses future periods
+535000 Holding losses — monetary gold and SDR
+535100 Holding losses — monetary gold
+535200 Holding losses — SDR
+536000 Holding losses — domestic liabilities
+536100 Holding losses — accounts payable payables/receivables
+537000 Holding losses — external liabilities
+537100 Holding losses — accounts payable payables/receivables
+537200 Holding losses — securities securities, other than shares
+537300 Holding losses — bank loans and loans
+537400 Holding losses — other loans and loans
+537500 Holding losses — technical insurance reserves
+537600 Holding losses — liabilities for financial lease
+540000 Losses from revaluation — other changes in volume
+541000 Other volume changes — non-financial assets
+541100 Other volume changes — buildings
+541110 Other volume changes — residential buildings
+541120 Other volume changes — non-residential buildings
+541200 Other volume changes — structures
+541210 Other volume changes — structures
+541220 Other volume changes — transfer devices
+541300 Other volume changes — machines and equipment
+541310 Other volume changes — transport equipment
+541320 Other volume changes — other machines and equipment
+541400 Other volume changes — furniture, office accessories, tools, production and household inventory
+541500 Other volume changes — biological assets
+541600 Other volume changes — intangible assets
+541700 Other volume changes — stocks
+541710 Other volume changes — strategic stocks
+541720 Other volume changes — other stocks
+541800 Other volume changes — valuables
+542000 Other volume changes — non-produced assets
+542100 Other volume changes — land
+542200 Other volume changes — subsoil
+542300 Other volume changes — other natural resources
+542400 Other volume changes — non-produced intangible assets
+543000 Other volume changes — domestic financial assets
+543100 Other volume changes — cash assets in cash on hand
+543200 Other volume changes — TSA in national currency
+543300 Other volume changes — other accounts in national currency
+543400 Other volume changes — other accounts in foreign currency
+543500 Other volume changes — investments
+543510 Other volume changes — securities securities, other than shares
+543520 Other volume changes — loans and loans
+543530 Other volume changes — shares and other forms participation in equity
+543540 Other volume changes — technical insurance reserves
+543550 Other volume changes — bank deposits
+543600 Other volume changes — accounts receivable payables/receivables
+543610 Expenses for doubtful debts
+544000 Other volume changes — external financial assets
+544100 Other volume changes — cash assets in cash on hand
+544200 Other volume changes — TSA in foreign currency
+544300 Other volume changes — other accounts in foreign currency
+544400 Other volume changes — investments
+544410 Other volume changes — securities securities, other than shares
+544420 Other volume changes — loans and loans
+544430 Other volume changes — shares and other forms participation in equity
+544440 Other volume changes — technical insurance reserves
+544450 Other volume changes — bank deposits
+544500 Other volume changes — accounts receivable payables/receivables
+544510 Expenses for doubtful debts
+545000 Other volume changes — monetary gold and SDR
+545100 Other volume changes — monetary gold
+545200 Other volume changes — SDR
+546000 Other volume changes — domestic liabilities
+546100 Other volume changes — accounts payable payables/receivables
+546200 Other volume changes — securities securities, other than shares
+546300 Other volume changes — bank loans and loans
+546400 Other volume changes — other accounts payable payables/receivables
+546500 Other volume changes — technical insurance reserves
+546600 Other volume changes — liabilities for financial lease
+547000 Other volume changes — external liabilities
+547100 Other volume changes — accounts payable payables/receivables
+547200 Other volume changes — securities securities, other than shares
+547300 Other volume changes — bank loans and loans
+547400 Other volume changes — other accounts payable payables/receivables
+547500 Other volume changes — technical insurance reserves
+547600 Other volume changes — liabilities for financial lease
+600000 Chistoe operatsionnoe saldo
+610000 Sovokupnost income and expenses
+700000 Zabalansovye accounts
+701000 Arendovannye assets
+702000 Inventory-tangible valuables, prinyatye for otvetstvennoe storage
+703000 Forms strict accountability
+704000 Cash documents
+705000 Spisannaya payables/receivables debitorov, not imeyushchikh platezhesposobnosti
+706000 Payables/receivables uchashchikhsya and studentov for nevozvrashchennym securities assets
+707000 Perekhodyashchie sportivnye prizy and kubki
+708000 Neoplachennye putevki (besplatnye)
+709000 Raschetnye documents, ozhidayushchie ispolneniya

@@ -1,0 +1,4 @@
+<resources>
+    <!-- Tajik for "chart of accounts", written in Latin letters; the same in every system language. -->
+    <string name="app_name" translatable="false">Naqshai Hisobho</string>
+</resources>

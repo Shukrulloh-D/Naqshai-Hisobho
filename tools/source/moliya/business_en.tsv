@@ -1,0 +1,255 @@
+Раздел 1. Активы	Section 1. Assets
+Оборотные активы	Current assets
+10100	Cash on hand
+10110	Cash in national currency
+10120	Cash in foreign currency
+10130	Monetary documents
+10140	Cash equivalents
+10200	Cash at bank
+10210	Accounts in national currency
+10220	Foreign currency accounts with local banks
+10230	Accounts with foreign banks
+10240	Restricted cash at banks
+10250	Cash in transit
+10300	Short-term investments
+10310	Debt securities
+10320	Equity securities
+10330	Loans granted
+10340	Term deposits
+10350	Current portion of long-term investments
+10360	Other short-term investments
+10400	Trade receivables
+10410	Accounts receivable
+10420	Notes receivable
+10430	Allowance for doubtful debts
+10500	Other receivables
+10510	Advances paid to suppliers
+10520	Receivables from employees
+10530	Prepaid taxes
+10540	Taxes recoverable
+10550	Interest receivable
+10560	Dividends receivable
+10570	Current portion of long-term receivables
+10580	Receivables from subsidiaries (parent companies)
+10590	Receivables from other operations
+10600	Founders' (participants') contributions receivable to the charter capital
+10700	Inventories
+10710	Goods
+10719	Unrealized trade margin
+10720	Raw materials and supplies
+10730	Work in progress
+10740	Finished goods
+10750	Agricultural produce from biological assets
+10760	Fuel
+10770	Spare parts
+10780	Tools and supplies
+10790	Other inventories
+10800	Prepaid expenses
+10810	Prepaid services
+10820	Prepaid rent
+10830	Other prepayments
+10900	Non-current assets held for sale
+10910	Fixed assets held for sale
+10920	Current assets of discontinued operations
+10930	Other non-current assets held for sale
+Внеоборотные активы	Non-current assets
+11000	Fixed assets
+11010	Buildings and structures
+11020	Machinery and equipment
+11030	Office equipment
+11040	Furniture and fixtures
+11050	Vehicles
+11060	Leasehold improvements
+11070	Land improvements
+11080	Other fixed assets
+11090	Construction in progress
+11100	Accumulated depreciation of fixed assets
+11110	Accumulated depreciation – buildings and structures
+11120	Accumulated depreciation – machinery and equipment
+11130	Accumulated depreciation – office equipment
+11140	Accumulated depreciation – furniture and fixtures
+11150	Accumulated depreciation – vehicles
+11160	Accumulated depreciation – leasehold improvements
+11170	Accumulated depreciation – land improvements
+11180	Accumulated depreciation – other fixed assets
+11200	Natural resources
+11210	Mineral ore deposits
+11220	Hydrocarbon deposits
+11290	Accumulated depletion of natural resources
+11300	Intangible assets
+11310	Land use rights
+11320	Goodwill
+11330	Patents, licences, franchises
+11340	Trademarks
+11350	Copyrights
+11360	Software
+11370	Other intangible assets
+11390	Accumulated amortization of intangible assets
+11400	Biological assets
+11410	Animals (consumable biological assets)
+11420	Animals (bearer biological assets)
+11430	Plants (consumable biological assets)
+11440	Bearer plants
+11450	Biological assets carried at cost
+11460	Other biological assets
+11500	Investment property
+11510	Buildings and structures
+11520	Reconstruction of investment property
+11600	Long-term investments
+11610	Debt securities
+11620	Loans granted
+11630	Investments in subsidiaries
+11640	Investments in joint ventures
+11650	Investments in associates
+11660	Other long-term investments
+11661	Discounts on long-term investments
+11662	Premiums on long-term investments
+11700	Deferred tax assets
+11800	Long-term receivables
+11810	Long-term receivables from customers
+11820	Notes received
+11830	Long-term deferred expenses
+11840	Other long-term receivables
+11900	Long-term assets of discontinued operations
+Раздел 2. Обязательства	Section 2. Liabilities
+Текущие обязательства	Current liabilities
+22000	Trade payables
+22010	Accounts payable
+22020	Short-term notes payable
+22030	Advances received
+22040	Other payables
+22100	Short-term borrowings
+22110	Bank loans and borrowings
+22120	Other loans and borrowings
+22130	Current portion of long-term borrowings
+22140	Other short-term borrowings
+22141	Discounts on bonds and notes
+22142	Premiums on bonds
+22200	Short-term accrued liabilities
+22210	Wages payable
+22220	Pension tax payable
+22230	Income tax payable
+22240	Social tax payable
+22250	Dividends payable
+22260	Interest payable
+22270	Other accrued expenses
+22300	Taxes payable
+22310	Profit tax payable
+22320	VAT payable
+22330	Excise duties payable
+22340	Property tax payable
+22350	Road tax payable
+22360	Land tax payable
+22370	Other taxes payable
+22400	Provisions for future expenses and payments
+22410	Provision for holiday pay
+22420	Warranty provision
+22430	Provision for litigation
+22440	Other accrued provisions
+22500	Other current liabilities
+22510	Liabilities to founders
+22520	Payables to subsidiaries (parent companies)
+22530	Current liabilities of discontinued operations
+Долгосрочные обязательства	Long-term liabilities
+22600	Long-term liabilities
+22610	Bonds payable
+22620	Bank loans and borrowings
+22630	Other loans and borrowings
+22640	Notes payable
+22650	Finance lease liabilities
+22660	Long-term liabilities of discontinued operations
+22670	Other long-term liabilities
+22691	Discounts on long-term bonds
+22692	Premiums on long-term bonds
+22700	Deferred income
+22710	Deferred income – grants
+22720	Long-term advances received
+22730	Other deferred income
+22800	Deferred tax liabilities
+Раздел 3. Собственный капитал	Section 3. Equity
+33000	Authorized (charter) capital
+33010	Ordinary shares
+33020	Preference shares
+33030	Additional paid-in capital
+33090	Treasury shares
+33100	Additional capital
+33110	Grants and earmarked financing
+33120	Fixed assets revaluation adjustments
+33130	Other assets revaluation adjustments
+33140	Exchange differences on foreign operations
+33150	Donated assets
+33160	Other additional capital
+33200	Retained earnings
+33210	Retained earnings of the reporting year
+33220	Retained earnings of prior years
+33300	Reserve capital
+33400	Minority interest
+Раздел 4. Операционные доходы	Section 4. Operating income
+44000	Operating income
+44010	Sales revenue
+44020	Other operating income
+44090	Sales returns and discounts
+44100	Income from biological assets
+44110	Gain (loss) on initial recognition of biological assets
+44120	Income from harvesting agricultural produce
+44130	Gain (loss) from changes in fair value of biological assets
+Раздел 5. Операционные расходы	Section 5. Operating expenses
+55000	Cost of inventories, works and services sold
+55010	Cost of sales
+55020	Inventory value adjustments
+55030	Inventory transportation costs
+55040	Processing costs
+55050	Inventory acquisition costs
+55100	Costs of producing biological assets
+55200	Selling expenses
+55210	Advertising and sales promotion expenses
+55220	Staff costs
+55230	Social fund contributions
+55240	Storage and transportation expenses
+55250	Bad debt expenses
+55260	Warranty service expenses
+55270	Depreciation and amortization expenses
+55280	Bonus expenses
+55290	Other selling expenses
+55300	General and administrative expenses
+55310	Staff costs
+55311	Social fund contributions
+55312	Rent expenses
+55313	Professional services fees
+55314	Taxes and fees
+55315	Office supplies expenses
+55316	Repair and maintenance of fixed assets
+55317	Computer support expenses
+55318	Business travel expenses
+55319	Fines, penalties and forfeits
+55320	Research and development expenses
+55321	Depreciation of fixed assets
+55322	Amortization of intangible assets
+55323	Audit expenses
+55324	Non-deductible VAT expenses
+55325	Utility expenses
+55326	Communication expenses
+55327	Electricity expenses
+55328	Fuel expenses
+55329	Hospitality expenses
+55330	Charitable expenses
+55350	Other general and administrative expenses
+Раздел 6. Доходы и расходы от неоперационной деятельности	Section 6. Non-operating income and expenses
+66000	Non-operating income
+66010	Interest income
+66020	Investment income
+66030	Dividend income
+66040	Foreign exchange gains
+66050	Currency conversion gains
+66060	Gains on disposal of long-term assets
+66070	Other non-operating income
+66100	Non-operating expenses
+66110	Interest expenses
+66120	Investment losses
+66130	Impairment losses
+66140	Foreign exchange losses
+66150	Currency conversion losses
+66160	Losses on disposal of long-term assets
+66170	Other non-operating expenses
+66200	Profit tax expense (income)
+70000	Summary of income and expenses

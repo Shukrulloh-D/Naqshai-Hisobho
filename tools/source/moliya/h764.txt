@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Content-Length: 5106342
+Content-Type: application/pdf
+Server: Microsoft-IIS/10.0
+Strict-Transport-Security: max-age=2592000
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Permitted-Cross-Domain-Policies: none
+Permissions-Policy: geolocation=(), microphone=(), camera=()
+X-Powered-By: ASP.NET
+Date: Tue, 01 Dec 2026 04:22:47 GMT
+Set-Cookie: cookiesession1=678A8C32E4C206D4FFE253FDE53AC505;Expires=Wed, 01 Dec 2027 04:21:18 GMT;Path=/;HttpOnly
+
