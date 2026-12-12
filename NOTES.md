@@ -46,18 +46,35 @@ python3 tools/check_data.py               # быстрая проверка acco
 - `README.md` — источники данных и формат.
 
 ## Текущее состояние
-Сделано и работает (проверено сборкой и unit-тестами 2026-12-01):
+Обновлено 2026-12-12.
+
+Публикация (аккаунт разработчика — владелец Shukrulloh, fehristi.dev@gmail.com, developer name «Fehristi hisobho»):
+- Аккаунт Play Console создан, личность и устройство подтверждены, trader status — non-trader.
+- Приложение создано в Play Console: Naqshai Hisobho, `tj.fehrist.hisobho`. Все анкеты App content заполнены
+  (без рекламы, без входа, Data safety — данные не собираются, 18+, IARC — Reference/Educational, финансовых функций нет).
+- Store listing только на русском (таджикского в Play нет; English можно добавить из `docs/play-store/listing-en.md`).
+  Скриншоты (телефон + планшет 7"/10") загружены, ассеты помечены как отредактированные ИИ.
+- Privacy policy опубликована: https://shukrulloh-d.github.io/fehrist-privacy/ (репо `Shukrulloh-D/fehrist-privacy`),
+  копия — `docs/play-store/privacy-policy.html`.
+- Новый upload key создан 2026-12-12 (CN=Shukrulloh Andalibzoda, SHA1 D8:AE:81:35:...:C5:B0), Play App Signing включен.
+  Старый ключ (CN=magadan, O=WGrimmer) утерян; бандл с ним переименован в `app/release/OLD-KEY-do-not-upload.aab`.
+- Версия 10 (7.0) загружена в Closed testing (Alpha) и отправлена на проверку Google 2026-12-12.
+  Тестеры — Google-группа `testimgoogleplay@googlegroups.com` (взаимное тестирование через Telegram), все страны.
+- Automatic protection включена; функция «Поделиться APK» считается недоделанной (решить: убрать или доделать).
+- Код перенесен в репозиторий `Shukrulloh-D/Naqshai-Hisobho`.
+
+Приложение (проверено сборкой и unit-тестами 2026-12-01):
 - Полный редизайн на Compose, онбординг с выбором языка, поиск, избранное, недавние, разделы, крупный шрифт, темная тема.
 - Данные: credit 858 (названия и описания TJ/RU — официальные НБТ), islamic 2647 (только названия), business 255
   (официальные названия TJ/RU; описания TJ/RU у 92 счетов из методических указаний №41), budget 1274 (TJ — официальные №173).
 - Счета для самого НБТ не добавлены (по требованию владельца).
-- Поделиться APK офлайн (Bluetooth/Quick Share), адаптив для планшетов, подписанный AAB ~4.4 МБ, lint — только OldTargetApi/NewerVersionAvailable.
+- Адаптив для планшетов, подписанный AAB, R8 включен (minify + shrinkResources).
 
 Не проверено / недоделано:
 - [НЕ ПРОВЕРЕНО] UI-тесты (`ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`) после последних изменений — не запускались.
 - [НЕ ПРОВЕРЕНО] Внешний вид двухпанельного режима, длинных описаний предприятий и отправки APK на реальном устройстве.
-- Нет скриншотов для Play: папка `docs/play-store/screenshots/`, упомянутая в PUBLISHING.md, не создана.
-- Приложение еще не загружено в Play Console.
+- В приложении нет ссылки на privacy policy (Google требует) — нужно для версии 7.1.
+- Скриншоты для Play лежат у владельца, в репозиторий (`docs/play-store/screenshots/`) не добавлены.
 
 Известные ограничения:
 - Бюджетный план: Минфин публикует только TJ, поэтому RU/EN — переводы. Исламский план — только названия, без описаний.
@@ -79,7 +96,7 @@ python3 tools/check_data.py               # быстрая проверка acco
   CLI-эмулятор (падает) → UI-тесты только в Android Studio; material-icons-extended (слишком тяжелый) → `AppIcons.kt`.
 
 ## Подводные камни
-- Проект **не git-репозиторий** — истории изменений нет, бэкап делать вручную.
+- Репозиторий: `Shukrulloh-D/Naqshai-Hisobho`. Ключ подписи и `keystore.properties` в git не хранятся — копии у владельца.
 - Gradle нужен JBR из Android Studio (flatpak), иначе ошибки с Java 25.
 - compileSdk задан как `release(37) { minorApiLevel = 2 }` — этого требуют зависимости.
 - Unit-тесты читают `accounts.json`; он объявлен входом задачи `Test`, чтобы не брался кэш.
@@ -92,8 +109,10 @@ python3 tools/check_data.py               # быстрая проверка acco
 - `tools/source/temp_script.py`, `temp_accounts.txt` — [НЕ ПРОВЕРЕНО] похоже, остатки старых версий, не используются.
 
 ## Следующие шаги
-1. Запустить в Android Studio `ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`; проверить вручную планшет и отправку APK по Bluetooth.
-2. Сделать скриншоты (телефон, при желании планшет) в `docs/play-store/screenshots/`.
-3. Опубликовать privacy policy, создать аккаунт разработчика, закрытое тестирование 12 человек × 14 дней (см. `docs/PUBLISHING.md`).
-4. Перед каждой загрузкой увеличивать `versionCode` (сейчас 10) и `versionName` (сейчас 7.0).
-5. По желанию: описания для исламского плана (если НБТ опубликует), EN-перевод описаний предприятий, обновление targetSdk при новых требованиях Play.
+1. Дождаться одобрения закрытого теста → пост в Telegram-ветке взаимного тестирования, ссылка друзьям; набрать 12+ тестеров на 14 дней.
+2. Версия 7.1 (versionCode 11): ссылка на privacy policy в настройках; решение по «Поделиться APK»; правки по отзывам.
+   Желательно 1–2 обновления за время теста.
+3. Запустить в Android Studio `ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`.
+4. После 14 дней — Apply for production (только владелец аккаунта), затем Production release.
+5. Идеи: тесты для студентов по плану счетов (после — тег Test preparation), веб-версия на TypeScript.
+6. По желанию: описания для исламского плана (если НБТ опубликует), EN-перевод описаний предприятий, English store listing.
