@@ -28,6 +28,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -37,6 +38,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.note.fehrist.BuildConfig
+import com.note.fehrist.data.AccountDomain
 import com.note.fehrist.data.AppLanguage
 import com.note.fehrist.data.TextSize
 import com.note.fehrist.data.ThemeMode
@@ -45,6 +47,14 @@ import com.note.fehrist.ui.welcome.AppLogo
 import com.note.fehrist.ui.LocalStrings
 
 private const val TELEGRAM_URL = "https://t.me/fehristihisobho"
+
+// Official sources of the data (Google Play: government information must link to its source).
+private val SOURCE_URLS = linkedMapOf(
+    AccountDomain.CREDIT to "https://nbt.tj/",
+    AccountDomain.ISLAMIC to "https://nbt.tj/files/islamik_banking/FEHRAST%20HT_TQI.pdf",
+    AccountDomain.BUSINESS to "https://moliya.tj/Admin/Documents/GetFile/512",
+    AccountDomain.BUDGET to "https://moliya.tj/Admin/Documents/GetFile/515",
+)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -130,6 +140,14 @@ fun SettingsScreen(
                     Text(strings.businessBasis, style = MaterialTheme.typography.bodySmall)
                     Text(strings.budgetBasis, style = MaterialTheme.typography.bodySmall)
                     Text(strings.dataSource, style = MaterialTheme.typography.bodySmall)
+                    Text(strings.sourcesTitle, style = MaterialTheme.typography.titleSmall)
+                    Column {
+                        SOURCE_URLS.forEach { (domain, url) ->
+                            TextButton(onClick = { uriHandler.openUri(url) }) {
+                                Text(strings.sourceName(domain), style = MaterialTheme.typography.bodySmall)
+                            }
+                        }
+                    }
                     Text(
                         strings.disclaimer,
                         style = MaterialTheme.typography.bodySmall,
