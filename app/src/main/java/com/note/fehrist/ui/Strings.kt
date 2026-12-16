@@ -158,8 +158,8 @@ data class Strings(
             sourceName = { d -> when (d) {
                 AccountDomain.CREDIT -> "Бонки миллии Тоҷикистон: санадҳои меъёрӣ (ташкилотҳои қарзӣ)"
                 AccountDomain.ISLAMIC -> "Бонки миллии Тоҷикистон: қарори №45 аз 12.04.2018 (PDF)"
-                AccountDomain.BUSINESS -> "Вазорати молия: фармоиши №41 аз 27.05.2011 (PDF)"
-                AccountDomain.BUDGET -> "Вазорати молия: фармоиши №173 аз 26.01.2015 (PDF)"
+                AccountDomain.BUSINESS -> "Вазорати молия: фармоиши №41 аз 27.05.2011"
+                AccountDomain.BUDGET -> "Вазорати молия: фармоиши №173 аз 26.01.2015"
             } },
             welcomeTitle = "Хуш омадед!",
             welcomeText = "Нақшаи ҳисобҳои муҳосибии Ҷумҳурии Тоҷикистон – дар телефони шумо, бе интернет.",
@@ -229,8 +229,8 @@ data class Strings(
             sourceName = { d -> when (d) {
                 AccountDomain.CREDIT -> "Национальный банк Таджикистана: нормативные акты (кредитные организации)"
                 AccountDomain.ISLAMIC -> "Национальный банк Таджикистана: постановление №45 от 12.04.2018 (PDF)"
-                AccountDomain.BUSINESS -> "Министерство финансов: распоряжение №41 от 27.05.2011 (PDF)"
-                AccountDomain.BUDGET -> "Министерство финансов: приказ №173 от 26.01.2015 (PDF)"
+                AccountDomain.BUSINESS -> "Министерство финансов: распоряжение №41 от 27.05.2011"
+                AccountDomain.BUDGET -> "Министерство финансов: приказ №173 от 26.01.2015"
             } },
             welcomeTitle = "Добро пожаловать!",
             welcomeText = "План бухгалтерских счетов Республики Таджикистан – в вашем телефоне, без интернета.",
@@ -300,8 +300,8 @@ data class Strings(
             sourceName = { d -> when (d) {
                 AccountDomain.CREDIT -> "National Bank of Tajikistan: regulations (credit institutions)"
                 AccountDomain.ISLAMIC -> "National Bank of Tajikistan: Resolution No. 45 of 12.04.2018 (PDF)"
-                AccountDomain.BUSINESS -> "Ministry of Finance: Order No. 41 of 27.05.2011 (PDF)"
-                AccountDomain.BUDGET -> "Ministry of Finance: Order No. 173 of 26.01.2015 (PDF)"
+                AccountDomain.BUSINESS -> "Ministry of Finance: Order No. 41 of 27.05.2011"
+                AccountDomain.BUDGET -> "Ministry of Finance: Order No. 173 of 26.01.2015"
             } },
             welcomeTitle = "Welcome!",
             welcomeText = "The accounting charts of accounts of the Republic of Tajikistan – on your phone, offline.",

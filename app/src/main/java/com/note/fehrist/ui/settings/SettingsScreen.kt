@@ -52,8 +52,8 @@ private const val TELEGRAM_URL = "https://t.me/fehristihisobho"
 private val SOURCE_URLS = linkedMapOf(
     AccountDomain.CREDIT to "https://nbt.tj/",
     AccountDomain.ISLAMIC to "https://nbt.tj/files/islamik_banking/FEHRAST%20HT_TQI.pdf",
-    AccountDomain.BUSINESS to "https://moliya.tj/Admin/Documents/GetFile/512",
-    AccountDomain.BUDGET to "https://moliya.tj/Admin/Documents/GetFile/515",
+    AccountDomain.BUSINESS to "https://moliya.tj/Documents/Index/366",
+    AccountDomain.BUDGET to "https://moliya.tj/Documents/Index/366",
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
