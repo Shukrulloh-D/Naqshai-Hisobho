@@ -69,4 +69,4 @@ tools/                              скрипты, которыми чисти�
 
 ## Сборка
 
-Нужен JDK 17+ (подходит JBR из Android Studio). `./gradlew :app:assembleDebug`.
+Нужен JDK 17+ (проверено на JDK 25). `./gradlew :app:assembleDebug`.

@@ -11,7 +11,6 @@
 
 ## Как запустить
 ```sh
-export JAVA_HOME=$(ls -d /var/lib/flatpak/app/com.google.AndroidStudio/x86_64/stable/*/files/extra/jbr | head -1)
 ./gradlew :app:testDebugUnitTest          # unit-тесты + проверки качества данных (32 шт., все зеленые)
 ./gradlew :app:assembleDebug              # debug APK
 ./gradlew :app:assembleDebugAndroidTest   # только сборка UI-тестов
@@ -20,7 +19,8 @@ export JAVA_HOME=$(ls -d /var/lib/flatpak/app/com.google.AndroidStudio/x86_64/st
 python3 tools/check_data.py               # быстрая проверка accounts.json
 ```
 - UI-тесты (`app/src/androidTest`) запускать **только из Android Studio** — CLI-эмулятор на этой машине падает (segfault).
-- Переменных окружения нет, кроме `JAVA_HOME` (системный JDK 25 слишком новый; нужен JBR из Android Studio).
+- Переменных окружения нет. Gradle 9.6 работает на системном JDK 25 (проверено 2026-12-16); JBR Android Studio
+  (`~/.local/share/android-studio/jbr`) — тоже Java 25.
 - Подпись release: файл `keystore.properties` (ключи `storeFile`, `storePassword`, `keyAlias`, `keyPassword`) +
   `keystore/fehrist-upload.jks`. Оба в `.gitignore`, пароли — у владельца проекта. Без файла собирается неподписанный бандл.
 
@@ -46,7 +46,20 @@ python3 tools/check_data.py               # быстрая проверка acco
 - `README.md` — источники данных и формат.
 
 ## Текущее состояние
-Обновлено 2026-12-12.
+Обновлено 2026-12-16.
+
+Веб-версия (2026-12-16): отдельный репозиторий `Shukrulloh-D/naqshai-hisobho-web` (`~/naqshai-hisobho-web`), Next.js.
+- Данные не копирует в git: при сборке скачивает `app/src/main/assets/accounts.json` из этого репозитория (ветка main).
+- Публикуется на Vercel: https://naqshai-hisobho-web.vercel.app (пересборка при push в веб-репозиторий).
+  После push изменений `accounts.json` здесь `.github/workflows/redeploy-web.yml` дергает Vercel Deploy Hook
+  (секрет `VERCEL_DEPLOY_HOOK` в этом репозитории). [НЕ ПРОВЕРЕНО] — пока секрет не задан, workflow падает.
+- В веб-версии есть режим «Тест» (`/quiz`); в Android-приложении его нет.
+
+Данные (2026-12-16): исправлено 189 опечаток в таджикских текстах (68 счетов, из них 19 названий), в т.ч.
+credit 90000 «Ҳисобҳои ғайритавозунӣ». Классы: «к»/«й» вместо «ӣ» (старый шрифт), х/к/г/ч вместо ҳ/қ/ғ/ҷ, лишние/
+переставленные буквы; «беъэтимод» → «беэътимод» (29 мест в описаниях №41). Проверено: check_data.py, 32 unit-теста.
+Не тронуто: «тағйир…» (верно), «нахи пахта», «ХХХ»/«х» в проводках, «тарх карда» (business:11500, смысл не ясен).
+RU/EN тексты на опечатки подробно не проверялись.
 
 Публикация (аккаунт разработчика — владелец Shukrulloh, fehristi.dev@gmail.com, developer name «Fehristi hisobho»):
 - Аккаунт Play Console создан, личность и устройство подтверждены, trader status — non-trader.
@@ -97,7 +110,6 @@ python3 tools/check_data.py               # быстрая проверка acco
 
 ## Подводные камни
 - Репозиторий: `Shukrulloh-D/Naqshai-Hisobho`. Ключ подписи и `keystore.properties` в git не хранятся — копии у владельца.
-- Gradle нужен JBR из Android Studio (flatpak), иначе ошибки с Java 25.
 - compileSdk задан как `release(37) { minorApiLevel = 2 }` — этого требуют зависимости.
 - Unit-тесты читают `accounts.json`; он объявлен входом задачи `Test`, чтобы не брался кэш.
 - Записывать `accounts.json` только через `tools/accounts_io.py` (сортировка: credit, budget, islamic, business; islamic/business — в порядке документа).
@@ -114,5 +126,7 @@ python3 tools/check_data.py               # быстрая проверка acco
    Желательно 1–2 обновления за время теста.
 3. Запустить в Android Studio `ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`.
 4. После 14 дней — Apply for production (только владелец аккаунта), затем Production release.
-5. Идеи: тесты для студентов по плану счетов (после — тег Test preparation), веб-версия на TypeScript.
+5. Идеи: тесты для студентов по плану счетов (после — тег Test preparation).
+   Режим «Тест» есть в веб-версии — можно перенести в приложение.
+   Уточнить у владельца «тарх карда» (business:11500); проверить опечатки в RU/EN текстах.
 6. По желанию: описания для исламского плана (если НБТ опубликует), EN-перевод описаний предприятий, English store listing.
