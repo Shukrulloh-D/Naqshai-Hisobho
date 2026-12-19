@@ -1,4 +1,4 @@
-# NOTES — Naqshai Hisobho (Fehrist)
+# NOTES — Naqshai Hisobho
 
 ## Что это за проект
 - Офлайн-справочник планов счетов Таджикистана для Android: кредитные организации (НБТ), исламские

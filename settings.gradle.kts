@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Fehrist"
+rootProject.name = "naqshai-hisobho"
 include(":app")
  
