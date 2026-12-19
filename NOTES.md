@@ -50,12 +50,12 @@ python3 tools/check_data.py               # быстрая проверка acco
 ## Текущее состояние
 Обновлено 2026-12-19.
 
-Версия 7.1 (2026-12-19, ветка `claude/v7.1`, не слита):
+Версия 7.2 (2026-12-19, ветка `claude/v7.1`, не слита; versionCode 12 — 11 уже загружен в Play):
 - Тест «Проверка знаний» как в веб-версии: кнопка «Тест» в верхней панели списка → 4 шага настройки (план и раздел,
   вид вопроса, сложность, количество), вопросы с 4 вариантами, подсказка 50/50, объяснение после ответа, «Открыть счет»,
   итог с процентом и временем, разбор, «Повторить ошибки», рекорды по настройкам.
 - «Поделиться приложением» убрано полностью (кнопки, `AppSharer.kt`, FileProvider, `share_paths.xml`, строки).
-- В настройках — ссылка «Политика конфиденциальности». versionCode 11 / 7.1.
+- В настройках — ссылка «Политика конфиденциальности». versionCode 12 / 7.2.
 - `docs/play-store/privacy-policy.html`: добавлено «результаты теста хранятся на устройстве», дата 19.12.2026.
   [НЕ СДЕЛАНО] скопировать в репозиторий `Shukrulloh-D/fehrist-privacy` (index.html) — из сессии Claude push туда запрещен.
 - `StringsTest` теперь проверяет и строки-функции с enum/двумя аргументами (раньше `sourceName` из PR #3 ронял тест).
@@ -89,7 +89,7 @@ RU/EN тексты на опечатки подробно не проверял�
   копия — `docs/play-store/privacy-policy.html`.
 - Новый upload key создан 2026-12-12 (CN=Shukrulloh Andalibzoda, SHA1 D8:AE:81:35:...:C5:B0), Play App Signing включен.
   Старый ключ (CN=magadan, O=WGrimmer) утерян; бандл с ним переименован в `app/release/OLD-KEY-do-not-upload.aab`.
-- Версия 10 (7.0) загружена в Closed testing (Alpha) и отправлена на проверку Google 2026-12-12.
+- Версия 10 (7.0) загружена в Closed testing (Alpha) 2026-12-12, затем версия 11 (7.1, ссылки на источники из PR #3).
   Тестеры — Google-группа `testimgoogleplay@googlegroups.com` (взаимное тестирование через Telegram), все страны.
 - Automatic protection включена. «Поделиться APK» убрано в 7.1.
 - Код перенесен в репозиторий `Shukrulloh-D/Naqshai-Hisobho`.
@@ -144,9 +144,9 @@ RU/EN тексты на опечатки подробно не проверял�
 ## Следующие шаги
 0. Собрать ветку `claude/v7.1` (`testDebugUnitTest`, `assembleDebug`), исправить ошибки компиляции, если будут; прогнать
    UI-тесты в Android Studio; проверить на телефоне тест и ссылку на privacy policy. Слить в main, `bundleRelease`,
-   загрузить AAB 11 (7.1) в Closed testing. Скопировать `docs/play-store/privacy-policy.html` в `fehrist-privacy`.
+   загрузить AAB 12 (7.2) в Closed testing. Скопировать `docs/play-store/privacy-policy.html` в `fehrist-privacy`.
 1. Дождаться одобрения закрытого теста → пост в Telegram-ветке взаимного тестирования, ссылка друзьям; набрать 12+ тестеров на 14 дней.
-2. Версия 7.2 (versionCode 12): правки по отзывам тестеров.
+2. Версия 7.3 (versionCode 13): правки по отзывам тестеров. Каждая новая загрузка в Play — versionCode +1.
    Желательно 1–2 обновления за время теста.
 3. Запустить в Android Studio `ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`.
 4. После 14 дней — Apply for production (только владелец аккаунта), затем Production release.
