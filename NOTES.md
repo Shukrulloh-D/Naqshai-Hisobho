@@ -28,17 +28,19 @@ python3 tools/check_data.py               # быстрая проверка acco
 - `app/src/main/java/com/note/fehrist/`
   - `MainActivity.kt` — **точка входа**: тема, язык (`LocalStrings`), размер шрифта.
   - `MainViewModel.kt` — состояние списка: поиск (debounce), избранное, раздел, недавние.
-  - `AppSharer.kt` — «Поделиться приложением»: копирует установленный APK в cache, отдает через FileProvider (`${applicationId}.share`).
-  - `data/Account.kt` — модели: `AppLanguage`, `AccountDomain` (CREDIT, ISLAMIC, BUSINESS, BUDGET), `Localized`, `Account`.
+  - `quiz/` — тест (порт `src/features/quiz` из веб-версии, те же правила): `Quiz.kt` — генерация вопросов, уровни,
+    50/50, рекорды; `QuizViewModel.kt` — ход теста (настройка → вопросы → итог); `QuizScreen.kt` — экраны.
+    Рекорды и последние настройки — в DataStore (`quiz_best`, `quiz_last`, ключ рекорда как на вебе).
+    - `data/Account.kt` — модели: `AppLanguage`, `AccountDomain` (CREDIT, ISLAMIC, BUSINESS, BUDGET), `Localized`, `Account`.
   - `data/AccountCatalog.kt` — парсинг JSON, иерархия, разделы, поиск с нормализацией (ё, ҳ, ҷ, қ, ғ, ӣ, ӯ).
-  - `data/SettingsRepository.kt` — DataStore: язык, тема, размер текста, план, избранное, недавние, онбординг.
-  - `ui/FehristApp.kt` — навигация (`list`, `account/{key}`, `settings`); на ширине ≥720dp — две панели (список + счет).
+  - `data/SettingsRepository.kt` — DataStore: язык, тема, размер текста, план, избранное, недавние, онбординг, рекорды теста.
+  - `ui/FehristApp.kt` — навигация (`list`, `account/{key}`, `settings`, `quiz`); на ширине ≥720dp — две панели (список + счет).
   - `ui/Strings.kt` — **все строки интерфейса** на TJ/RU/EN (не strings.xml); `APP_BRAND`.
   - `ui/list`, `ui/detail`, `ui/settings`, `ui/welcome` — экраны; `ui/theme/Theme.kt` — цвета (зеленый/золотой), масштаб шрифта.
   - `ui/AppIcons.kt` — 2 иконки вместо тяжелого material-icons-extended.
 - `app/src/main/assets/accounts.json` — данные, одна запись на строку: `number`, `domain`, `name{tj,ru,en}`, `desc{tj,ru,en}`, `parent`.
-- `app/src/test` — `AccountCatalogTest`, `StringsTest`, `DataQualityTest` (форматы номеров, переводы, опечатки, смешанные алфавиты, полнота планов).
-- `app/src/androidTest` — `AppFlowTest`, `WelcomeTest`, `ScreenSizesTest` (320×568 + шрифт ×2, планшет 1280×800, альбомная).
+- `app/src/test` — `AccountCatalogTest`, `StringsTest`, `DataQualityTest` (форматы номеров, переводы, опечатки, смешанные алфавиты, полнота планов), `QuizTest`.
+- `app/src/androidTest` — `AppFlowTest` (в т.ч. прохождение теста), `WelcomeTest`, `ScreenSizesTest` (320×568 + шрифт ×2, планшет 1280×800, альбомная).
 - `tools/` — импорт/чистка данных: `import_nbt.py`, `import_islamic.py`, `import_minfin.py`, `import_business.py`,
   `import_business_guidance.py`, `fix_text.py`, `normalize_names.py`, `accounts_io.py` (общий load/save, порядок записей), `check_data.py`.
 - `tools/source/nbt`, `tools/source/moliya` — скачанные первоисточники (PDF + txt) и парсеры к ним.
@@ -46,7 +48,19 @@ python3 tools/check_data.py               # быстрая проверка acco
 - `README.md` — источники данных и формат.
 
 ## Текущее состояние
-Обновлено 2026-12-16.
+Обновлено 2026-12-19.
+
+Версия 7.2 (2026-12-19, ветка `claude/v7.1`, не слита; versionCode 12 — 11 уже загружен в Play):
+- Тест «Проверка знаний» как в веб-версии: кнопка «Тест» в верхней панели списка → 4 шага настройки (план и раздел,
+  вид вопроса, сложность, количество), вопросы с 4 вариантами, подсказка 50/50, объяснение после ответа, «Открыть счет»,
+  итог с процентом и временем, разбор, «Повторить ошибки», рекорды по настройкам.
+- «Поделиться приложением» убрано полностью (кнопки, `AppSharer.kt`, FileProvider, `share_paths.xml`, строки).
+- В настройках — ссылка «Политика конфиденциальности». versionCode 12 / 7.2.
+- `docs/play-store/privacy-policy.html`: добавлено «результаты теста хранятся на устройстве», дата 19.12.2026.
+  [НЕ СДЕЛАНО] скопировать в репозиторий `Shukrulloh-D/fehrist-privacy` (index.html) — из сессии Claude push туда запрещен.
+- `StringsTest` теперь проверяет и строки-функции с enum/двумя аргументами (раньше `sourceName` из PR #3 ронял тест).
+- [НЕ ПРОВЕРЕНО] Ничего не собиралось: в сессии Claude нет доступа к Google Maven/Gradle. Нужно собрать и прогнать
+  unit- и UI-тесты в Android Studio.
 
 Слияние (2026-12-16): ветка `claude/project-thread-326kr8` (PR #3) слита в main локально — в настройках добавлены
 ссылки на официальные источники (nbt.tj, moliya.tj) и отказ от гос. статуса (Google Play: Misleading Claims);
@@ -75,9 +89,9 @@ RU/EN тексты на опечатки подробно не проверял�
   копия — `docs/play-store/privacy-policy.html`.
 - Новый upload key создан 2026-12-12 (CN=Shukrulloh Andalibzoda, SHA1 D8:AE:81:35:...:C5:B0), Play App Signing включен.
   Старый ключ (CN=magadan, O=WGrimmer) утерян; бандл с ним переименован в `app/release/OLD-KEY-do-not-upload.aab`.
-- Версия 10 (7.0) загружена в Closed testing (Alpha) и отправлена на проверку Google 2026-12-12.
+- Версия 10 (7.0) загружена в Closed testing (Alpha) 2026-12-12, затем версия 11 (7.1, ссылки на источники из PR #3).
   Тестеры — Google-группа `testimgoogleplay@googlegroups.com` (взаимное тестирование через Telegram), все страны.
-- Automatic protection включена; функция «Поделиться APK» считается недоделанной (решить: убрать или доделать).
+- Automatic protection включена. «Поделиться APK» убрано в 7.1.
 - Код перенесен в репозиторий `Shukrulloh-D/Naqshai-Hisobho`.
 
 Приложение (проверено сборкой и unit-тестами 2026-12-01):
@@ -88,9 +102,8 @@ RU/EN тексты на опечатки подробно не проверял�
 - Адаптив для планшетов, подписанный AAB, R8 включен (minify + shrinkResources).
 
 Не проверено / недоделано:
-- [НЕ ПРОВЕРЕНО] UI-тесты (`ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`) после последних изменений — не запускались.
-- [НЕ ПРОВЕРЕНО] Внешний вид двухпанельного режима, длинных описаний предприятий и отправки APK на реальном устройстве.
-- В приложении нет ссылки на privacy policy (Google требует) — нужно для версии 7.1.
+- [НЕ ПРОВЕРЕНО] UI-тесты (`ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`) и экран теста на маленьком экране — не запускались.
+- [НЕ ПРОВЕРЕНО] Внешний вид двухпанельного режима и длинных описаний предприятий на реальном устройстве.
 - Скриншоты для Play лежат у владельца, в репозиторий (`docs/play-store/screenshots/`) не добавлены.
 
 Известные ограничения:
@@ -106,7 +119,11 @@ RU/EN тексты на опечатки подробно не проверял�
   Мои стилистические переформулировки откатывались. Правятся лишь опечатки, старая кодировка шрифта и смешанные алфавиты.
 - **Исламский и бизнес-планы — отдельные домены** с явным `parent` и порядком как в документе (не смешиваются с обычными счетами).
   Разделы без номера хранятся как диапазон (`10100–10930`, `109289–109577`).
-- **Бандл без split-APK** (`bundle { density/language/abi enableSplit = false }`) — иначе отправленный другу APK будет неполным.
+- **Бандл без split-APK** (`bundle { density/language/abi enableSplit = false }`) — было нужно для отправки APK; после 7.1
+  APK не отправляется, splits можно включить (меньше размер загрузки), но пока не меняли.
+- **«Поделиться приложением» убрано** (7.1): с Automatic protection копия APK не из Play может не запуститься; владелец решил убрать.
+- **Тест — порт веб-версии**: те же правила генерации и ключи рекордов. Приложение и веб могут отличаться в мелочах
+  (в вебе есть экспорт в Excel/CSV и горячие клавиши, в приложении — нет).
 - **Строки в `Strings.kt`, а не в ресурсах** — язык переключается внутри приложения независимо от системы.
 - В русском тексте №41 счет итогов назван 77000 — заменено на 70000, как в самом плане.
 - Отказались: `curl -k` для moliya.tj (запрещено) → используется официальный промежуточный сертификат GlobalSign;
@@ -125,13 +142,14 @@ RU/EN тексты на опечатки подробно не проверял�
 - `tools/source/temp_script.py`, `temp_accounts.txt` — [НЕ ПРОВЕРЕНО] похоже, остатки старых версий, не используются.
 
 ## Следующие шаги
-0. Запушить main (закроет PR #3), собрать и прогнать unit-тесты после слияния.
+0. Собрать ветку `claude/v7.1` (`testDebugUnitTest`, `assembleDebug`), исправить ошибки компиляции, если будут; прогнать
+   UI-тесты в Android Studio; проверить на телефоне тест и ссылку на privacy policy. Слить в main, `bundleRelease`,
+   загрузить AAB 12 (7.2) в Closed testing. Скопировать `docs/play-store/privacy-policy.html` в `fehrist-privacy`.
 1. Дождаться одобрения закрытого теста → пост в Telegram-ветке взаимного тестирования, ссылка друзьям; набрать 12+ тестеров на 14 дней.
-2. Версия 7.1 (versionCode 11): ссылка на privacy policy в настройках; решение по «Поделиться APK»; правки по отзывам.
+2. Версия 7.3 (versionCode 13): правки по отзывам тестеров. Каждая новая загрузка в Play — versionCode +1.
    Желательно 1–2 обновления за время теста.
 3. Запустить в Android Studio `ScreenSizesTest`, `AppFlowTest`, `WelcomeTest`.
 4. После 14 дней — Apply for production (только владелец аккаунта), затем Production release.
-5. Идеи: тесты для студентов по плану счетов (после — тег Test preparation).
-   Режим «Тест» есть в веб-версии — можно перенести в приложение.
+5. Идеи: после выхода теста — тег Test preparation в Play; экспорт плана в Excel/CSV (как в вебе).
    Уточнить у владельца «тарх карда» (business:11500); проверить опечатки в RU/EN текстах.
 6. По желанию: описания для исламского плана (если НБТ опубликует), EN-перевод описаний предприятий, English store listing.

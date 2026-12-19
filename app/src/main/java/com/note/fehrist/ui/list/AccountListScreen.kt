@@ -34,7 +34,6 @@ import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -109,7 +108,7 @@ fun AccountListScreen(
     language: AppLanguage,
     onOpenAccount: (String) -> Unit,
     onOpenSettings: () -> Unit,
-    onShareApp: () -> Unit,
+    onOpenQuiz: () -> Unit,
     selectedKey: String? = null,
 ) {
     val strings = LocalStrings.current
@@ -144,8 +143,8 @@ fun AccountListScreen(
                     }
                 },
                 actions = {
-                    IconButton(onClick = onShareApp) {
-                        Icon(Icons.Filled.Share, contentDescription = strings.shareApp)
+                    TextButton(onClick = onOpenQuiz, modifier = Modifier.testTag("open_quiz")) {
+                        Text(strings.quiz, fontWeight = FontWeight.Bold)
                     }
                     IconButton(onClick = onOpenSettings) {
                         Icon(Icons.Filled.Settings, contentDescription = strings.settings)
@@ -330,7 +329,7 @@ private fun FilterRow(
 }
 
 /** "Часть 2. ОБЯЗАТЕЛЬСТВА" → "Обязательства": chips need short, calm labels. */
-private fun sectionLabel(name: String): String {
+fun sectionLabel(name: String): String {
     val text = name.substringAfter(". ", name).trim()
     return if (text.length > 1 && text.uppercase() == text) text.lowercase().replaceFirstChar { it.uppercase() } else text
 }

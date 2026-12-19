@@ -2,6 +2,7 @@ package com.note.fehrist
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
@@ -54,6 +55,23 @@ class AppFlowTest {
         compose.onNodeWithText("Cash on hand – national currency").assertIsDisplayed()
         compose.onNodeWithContentDescription(ru.back).performClick()
         waitForText(ru.appTitle)
+    }
+
+    @Test
+    fun quizCanBeAnsweredToTheEnd() {
+        waitForText(ru.appTitle)
+        compose.onNodeWithTag("open_quiz").performClick()
+        waitForText(ru.quizStepWhat)
+        compose.onNodeWithTag("quiz_start").performClick()
+        waitForText(ru.quizProgress(1, 10))
+        compose.onNodeWithTag("quiz_hint").performClick()
+        repeat(10) {
+            // After the hint some options are gone: pick the first one still shown.
+            val n = (1..4).first { compose.onAllNodes(hasTestTag("quiz_option_$it")).fetchSemanticsNodes().isNotEmpty() }
+            compose.onNodeWithTag("quiz_option_$n").performClick()
+            compose.onNodeWithTag("quiz_next").performClick()
+        }
+        waitForText(ru.quizReview)
     }
 
     @Test
