@@ -4,7 +4,7 @@ import androidx.compose.material.icons.materialIcon
 import androidx.compose.material.icons.materialPath
 import androidx.compose.ui.graphics.vector.ImageVector
 
-/** The two icons the app needs beyond material-icons-core (avoids the huge extended set). */
+/** Icons the app needs beyond material-icons-core (avoids the huge extended set). */
 object AppIcons {
     val StarBorder: ImageVector by lazy {
         materialIcon(name = "StarBorder") {
@@ -32,6 +32,31 @@ object AppIcons {
                 lineToRelative(-3.32f, 2.88f)
                 lineToRelative(1f, 4.28f)
                 lineTo(12f, 15.4f)
+                close()
+            }
+        }
+    }
+
+    /** Graduation cap, as on the web quiz button. */
+    val School: ImageVector by lazy {
+        materialIcon(name = "School") {
+            materialPath {
+                moveTo(5f, 13.18f)
+                verticalLineToRelative(4f)
+                lineTo(12f, 21f)
+                lineToRelative(7f, -3.82f)
+                verticalLineToRelative(-4f)
+                lineTo(12f, 17f)
+                lineToRelative(-7f, -3.82f)
+                close()
+                moveTo(12f, 3f)
+                lineTo(1f, 9f)
+                lineToRelative(11f, 6f)
+                lineToRelative(9f, -4.91f)
+                verticalLineTo(17f)
+                horizontalLineToRelative(2f)
+                verticalLineTo(9f)
+                lineTo(12f, 3f)
                 close()
             }
         }
