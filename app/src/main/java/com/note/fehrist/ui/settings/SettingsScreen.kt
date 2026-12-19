@@ -47,6 +47,7 @@ import com.note.fehrist.ui.welcome.AppLogo
 import com.note.fehrist.ui.LocalStrings
 
 private const val TELEGRAM_URL = "https://t.me/fehristihisobho"
+private const val PRIVACY_POLICY_URL = "https://shukrulloh-d.github.io/fehrist-privacy/"
 
 // Official sources of the data (Google Play: government information must link to its source).
 private val SOURCE_URLS = linkedMapOf(
@@ -158,6 +159,10 @@ fun SettingsScreen(
                         onClick = { uriHandler.openUri(TELEGRAM_URL) },
                         modifier = Modifier.fillMaxWidth(),
                     ) { Text(strings.feedbackButton) }
+                    TextButton(
+                        onClick = { uriHandler.openUri(PRIVACY_POLICY_URL) },
+                        modifier = Modifier.testTag("privacy_policy"),
+                    ) { Text(strings.privacyPolicy) }
                     Text(
                         strings.version(BuildConfig.VERSION_NAME),
                         style = MaterialTheme.typography.labelMedium,

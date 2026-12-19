@@ -14,7 +14,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -34,7 +33,6 @@ import com.note.fehrist.ui.detail.AccountDetailScreen
 import com.note.fehrist.ui.list.AccountListScreen
 import com.note.fehrist.ui.settings.SettingsScreen
 import com.note.fehrist.ui.welcome.WelcomeScreen
-import kotlinx.coroutines.launch
 
 private object Routes {
     const val LIST = "list"
@@ -53,7 +51,6 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
     val catalog by viewModel.catalog.collectAsStateWithLifecycle()
     val strings = LocalStrings.current
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
 
     // Ignore repeated taps: popping the start destination would leave an empty screen.
     fun back() {
@@ -66,10 +63,8 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
     }
 
     fun shareApp() {
-        scope.launch {
-            if (!AppSharer.share(context, strings.shareApp)) {
-                Toast.makeText(context, strings.shareAppError, Toast.LENGTH_SHORT).show()
-            }
+        if (!AppSharer.share(context, strings.shareApp, strings.shareAppMessage)) {
+            Toast.makeText(context, strings.shareAppError, Toast.LENGTH_SHORT).show()
         }
     }
 
