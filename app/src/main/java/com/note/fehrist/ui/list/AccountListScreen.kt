@@ -1,5 +1,6 @@
 package com.note.fehrist.ui.list
 
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -143,8 +144,15 @@ fun AccountListScreen(
                     }
                 },
                 actions = {
-                    TextButton(onClick = onOpenQuiz, modifier = Modifier.testTag("open_quiz")) {
-                        Text(strings.quiz, fontWeight = FontWeight.Bold)
+                    // A tonal pill with an icon, like the quiz button in the web header.
+                    FilledTonalButton(
+                        onClick = onOpenQuiz,
+                        contentPadding = PaddingValues(start = 10.dp, end = 14.dp),
+                        modifier = Modifier.height(36.dp).testTag("open_quiz"),
+                    ) {
+                        Icon(AppIcons.School, contentDescription = null, modifier = Modifier.size(20.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text(strings.quiz, style = MaterialTheme.typography.labelLarge)
                     }
                     IconButton(onClick = onOpenSettings) {
                         Icon(Icons.Filled.Settings, contentDescription = strings.settings)
