@@ -17,7 +17,6 @@ import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -66,7 +65,6 @@ fun SettingsScreen(
     onThemeModeChange: (ThemeMode) -> Unit,
     textSize: TextSize,
     onTextSizeChange: (TextSize) -> Unit,
-    onShareApp: () -> Unit,
     onBack: () -> Unit,
 ) {
     val strings = LocalStrings.current
@@ -94,21 +92,6 @@ fun SettingsScreen(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-            ) {
-                Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text(strings.shareApp, style = MaterialTheme.typography.titleMedium)
-                    Text(strings.shareAppHint, style = MaterialTheme.typography.bodyMedium)
-                    FilledTonalButton(onClick = onShareApp, modifier = Modifier.fillMaxWidth().testTag("share_app")) {
-                        Icon(Icons.Filled.Share, contentDescription = null)
-                        Spacer(Modifier.width(8.dp))
-                        Text(strings.shareApp)
-                    }
-                }
-            }
-
             Group(strings.language) {
                 AppLanguage.entries.forEach { lang ->
                     Choice(lang.nativeName, selected = lang == language) { onLanguageChange(lang) }

@@ -8,8 +8,13 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.note.fehrist.quiz.QuizConfig
+import com.note.fehrist.quiz.QuizLevel
+import com.note.fehrist.quiz.QuizMode
+import com.note.fehrist.quiz.QuizScore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
+import org.json.JSONObject
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
@@ -25,6 +30,13 @@ data class Settings(
     val favorites: Set<String>,
     /** Recently opened account keys, most recent first. */
     val recent: List<String>,
+)
+
+data class QuizRecords(
+    /** Best result for each set of quiz settings (see [QuizConfig.key]). */
+    val best: Map<String, QuizScore> = emptyMap(),
+    /** Settings of the last quiz, so they don't have to be chosen again. */
+    val last: QuizConfig? = null,
 )
 
 private val Context.settingsStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
@@ -75,6 +87,30 @@ class SettingsRepository(context: Context) {
 
     suspend fun clearRecent() = store.edit { it.remove(RECENT) }
 
+    val quizRecords: Flow<QuizRecords> = store.data.map { prefs ->
+        QuizRecords(best = parseBest(prefs[QUIZ_BEST]), last = parseConfig(prefs[QUIZ_LAST]))
+    }
+
+    suspend fun rememberQuizConfig(config: QuizConfig) = store.edit { it[QUIZ_LAST] = configToJson(config) }
+
+    /** Saves the result if it beats the record. True when an earlier record was beaten (the first result isn't one). */
+    suspend fun submitQuizResult(config: QuizConfig, result: QuizScore): Boolean {
+        var beaten = false
+        store.edit { prefs ->
+            val best = parseBest(prefs[QUIZ_BEST])
+            val old = best[config.key]
+            if (com.note.fehrist.quiz.Quiz.isBetter(result, old)) {
+                beaten = old != null
+                val json = JSONObject()
+                for ((key, score) in best + (config.key to result)) {
+                    json.put(key, JSONObject().put("correct", score.correct).put("total", score.total))
+                }
+                prefs[QUIZ_BEST] = json.toString()
+            }
+        }
+        return beaten
+    }
+
     private companion object {
         const val MAX_RECENT = 10
         val ONBOARDED = booleanPreferencesKey("onboarded")
@@ -84,5 +120,35 @@ class SettingsRepository(context: Context) {
         val DOMAIN = stringPreferencesKey("account_domain")
         val FAVORITES = stringSetPreferencesKey("favorites")
         val RECENT = stringPreferencesKey("recent")
+        val QUIZ_BEST = stringPreferencesKey("quiz_best")
+        val QUIZ_LAST = stringPreferencesKey("quiz_last")
+
+        fun parseBest(json: String?): Map<String, QuizScore> = runCatching {
+            val obj = JSONObject(json ?: return emptyMap())
+            obj.keys().asSequence().mapNotNull { key ->
+                val score = obj.optJSONObject(key) ?: return@mapNotNull null
+                val total = score.optInt("total")
+                if (total <= 0) null else key to QuizScore(score.optInt("correct"), total)
+            }.toMap()
+        }.getOrDefault(emptyMap())
+
+        fun configToJson(config: QuizConfig): String = JSONObject()
+            .put("domain", config.domain.name)
+            .put("section", config.section ?: JSONObject.NULL)
+            .put("mode", config.mode.name)
+            .put("level", config.level.name)
+            .put("size", config.size)
+            .toString()
+
+        fun parseConfig(json: String?): QuizConfig? = runCatching {
+            val obj = JSONObject(json ?: return null)
+            QuizConfig(
+                domain = AccountDomain.valueOf(obj.getString("domain")),
+                section = if (obj.isNull("section")) null else obj.getString("section"),
+                mode = QuizMode.valueOf(obj.getString("mode")),
+                level = QuizLevel.valueOf(obj.getString("level")),
+                size = obj.getInt("size").takeIf { it > 0 } ?: return null,
+            )
+        }.getOrNull()
     }
 }

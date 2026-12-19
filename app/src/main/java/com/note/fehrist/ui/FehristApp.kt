@@ -1,6 +1,5 @@
 package com.note.fehrist.ui
 
-import android.widget.Toast
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -18,17 +17,18 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel as screenViewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.note.fehrist.AppSharer
 import com.note.fehrist.MainViewModel
 import com.note.fehrist.data.Settings
+import com.note.fehrist.quiz.QuizScreen
+import com.note.fehrist.quiz.QuizViewModel
 import com.note.fehrist.ui.detail.AccountDetailScreen
 import com.note.fehrist.ui.list.AccountListScreen
 import com.note.fehrist.ui.settings.SettingsScreen
@@ -37,6 +37,7 @@ import com.note.fehrist.ui.welcome.WelcomeScreen
 private object Routes {
     const val LIST = "list"
     const val SETTINGS = "settings"
+    const val QUIZ = "quiz"
     const val DETAIL = "account/{key}"
     fun detail(key: String) = "account/$key"
 }
@@ -50,7 +51,6 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
     val navController = rememberNavController()
     val catalog by viewModel.catalog.collectAsStateWithLifecycle()
     val strings = LocalStrings.current
-    val context = LocalContext.current
 
     // Ignore repeated taps: popping the start destination would leave an empty screen.
     fun back() {
@@ -60,12 +60,6 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
     if (!settings.onboarded) {
         WelcomeScreen(onLanguageChosen = { viewModel.completeOnboarding(it) })
         return
-    }
-
-    fun shareApp() {
-        if (!AppSharer.share(context, strings.shareApp, strings.shareAppMessage)) {
-            Toast.makeText(context, strings.shareAppError, Toast.LENGTH_SHORT).show()
-        }
     }
 
     Surface(color = MaterialTheme.colorScheme.background) {
@@ -108,7 +102,7 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
                             selectedKey = if (twoPane) selected else null,
                             onOpenAccount = ::openAccount,
                             onOpenSettings = { navController.navigate(Routes.SETTINGS) { launchSingleTop = true } },
-                            onShareApp = ::shareApp,
+                            onOpenQuiz = { navController.navigate(Routes.QUIZ) { launchSingleTop = true } },
                         )
                     }
                     if (!twoPane) {
@@ -160,7 +154,18 @@ fun FehristApp(viewModel: MainViewModel, settings: Settings) {
                         onThemeModeChange = { viewModel.setThemeMode(it) },
                         textSize = settings.textSize,
                         onTextSizeChange = { viewModel.setTextSize(it) },
-                        onShareApp = ::shareApp,
+                        onBack = ::back,
+                    )
+                }
+                composable(Routes.QUIZ) {
+                    // Scoped to this screen: opening an account from the quiz and coming back keeps the progress.
+                    val quizViewModel: QuizViewModel = screenViewModel()
+                    QuizScreen(
+                        viewModel = quizViewModel,
+                        catalog = catalog,
+                        language = settings.language,
+                        listDomain = settings.domain,
+                        onOpenAccount = { navController.navigate(Routes.detail(it)) },
                         onBack = ::back,
                     )
                 }
